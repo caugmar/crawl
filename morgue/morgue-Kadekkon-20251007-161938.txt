@@ -1,0 +1,213 @@
+ Dungeon Crawl Stone Soup version 0.33.1 (tiles) character file.
+
+Game seed: 5751835813535481835
+
+46 Kadekkon the Tinkerer (level 3, -2/19 HPs)
+             Began as a Deep Elf Forgewright on Oct 7, 2025.
+             Slain by a ribbon worm (5 damage)
+             ... on level 2 of the Dungeon.
+             The game lasted 00:12:51 (1205 turns).
+
+Kadekkon the Tinkerer (Deep Elf Forgewright)        Turns: 1205, Time: 00:12:52
+
+Health: -2/19      AC:  5    Str:  7    XL:     3   Next: 44%
+Magic:  19/27      EV:  4    Int: 21    God:    
+Gold:   52         SH:  0    Dex: 13    Spells: 7/8 levels left
+
+rFire   . . .        a - +0 hammer
+rCold   . . .        (no offhand)
+rNeg    . . .        e - +0 ring mail
+rPois   .            (no helmet)
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    .            (no boots)
+Will    .....        (no amulet)
+Stlth   ++           f - ring of magical power
+HPRegen 0.23/turn    g - ring of magical power
+MPRegen 0.40/turn
+
+%: no passive effects
+@: held
+A: magic regeneration
+a: no special abilities
+
+
+You were on level 2 of the Dungeon.
+You visited 1 branch of the dungeon, and saw 2 of its levels.
+
+You collected 52 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 hammer (weapon)
+ i - a +0 dagger
+ k - a +0 short sword
+Armour
+ b - a +0 robe
+ e - a +0 ring mail (worn)
+Jewellery
+ f - a ring of magical power (worn)
+ g - a ring of magical power (worn)
+Scrolls
+ d - a scroll of fog {unknown}
+ j - a scroll of identify {unknown}
+Potions
+ c - a potion of magic
+ h - a potion of attraction {unknown}
+
+
+   Skills:
+ + Level 0,1 Fighting
+ + Level 0,3 Armour
+ + Level 2,5 Dodging
+ + Level 3,1 Stealth
+ + Level 3,4 Spellcasting
+ + Level 5,1 Forgecraft
+
+
+You had 7 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Kinetic Grapnel       Frge           100%       1d8       5%          1
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Construct Spike Launche  Frge           50%        2d5       8%          2
+ Launch Clockwork Bee     Frge           25%        N/A       16%         3
+ Forge Blazeheart Golem   Fire/Frge      14%        N/A       83%         4
+ Forge Lightning Spire    Air/Frge       14%        3d4       83%         4
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (2/15)            
+
+Altars:
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+Aim: an endoplasm (moderately wounded, grapneled, 98% to hit)
+The kinetic grapnel hits the endoplasm.
+The endoplasm is severely wounded.
+The endoplasm freezes you.
+You are frozen.
+Your magical contamination has completely faded away.
+Casting: Kinetic Grapnel (safe; 5% risk of failure)
+Confirm with . or Enter, or press ? or * to list all spells.
+Aiming: Kinetic Grapnel (safe; 5% risk of failure)
+Press: ? - help, Shift-Dir - straight line
+Aim: an endoplasm (severely wounded, grapneled, 98% to hit)
+The kinetic grapnel hits the endoplasm.
+You kill the endoplasm!
+Casting: Kinetic Grapnel (safe; 5% risk of failure)
+Confirm with . or Enter, or press ? or * to list all spells.
+Aiming: Kinetic Grapnel (safe; 5% risk of failure)
+Press: ? - help, Shift-Dir - straight line
+Aim: a ribbon worm (92% to hit)
+The kinetic grapnel hits the ribbon worm.
+The ribbon worm is lightly wounded.
+Casting: Kinetic Grapnel (safe; 5% risk of failure)
+Confirm with . or Enter, or press ? or * to list all spells.
+Aiming: Kinetic Grapnel (safe; 5% risk of failure)
+Press: ? - help, Shift-Dir - straight line
+Aim: a ribbon worm (lightly wounded, grapneled, 92% to hit)
+The kinetic grapnel hits the ribbon worm!
+The ribbon worm is heavily wounded.
+The ribbon worm bites you.
+Casting: Kinetic Grapnel (safe; 5% risk of failure)
+Confirm with . or Enter, or press ? or * to list all spells.
+Aiming: Kinetic Grapnel (safe; 5% risk of failure)
+Press: ? - help, Shift-Dir - straight line
+Aim: a ribbon worm (heavily wounded, grapneled, 92% to hit)
+The kinetic grapnel hits the ribbon worm.
+The ribbon worm is heavily wounded.
+The ribbon worm bites you.
+* * * LOW HITPOINT WARNING * * *
+You struggle to detach yourself from the web.
+The ribbon worm bites you.
+You die...
+
+             #.####
+      #.#    #.#
+      #.#    #.#  #
+      #.#  ###.####
+      #.#  #.......
+#### ##.#  #.#.##.#
+#....#..#  #.#.##.#
+  ##....####.#.##.#
+ ##). #.†.........#
+ #?.ß.##@###.#.####
+ .ß$$..#w# #.#.###.
+ ..|$ß.).# #.#.....
+ #.ß..#..# #.#####.
+ ##.J #... ..#   ##
+ ...  !...##>#    #
+ #.  ..#.###..    #
+ #  .###.#
+   ..  ..#
+  ##   ###
+
+
+You could see a ribbon worm (grapneled).
+
+Vanquished Creatures
+  An adder (D:2)
+  2 dart slugs (D:1)
+  6 giant cockroaches (D:1)
+  2 hobgoblins
+  2 jackals (D:1)
+  4 ball pythons
+  5 bats (D:1)
+  An endoplasm (D:2)
+  5 frilled lizards (D:1)
+  A goblin (D:2)
+  2 kobolds
+  2 quokkas (D:1)
+  7 rats
+40 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Learned a level 1 spell: Kinetic Grapnel
+     0 | D:1      | Kadekkon the Deep Elf Forgewright began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 6/6
+   213 | D:1      | Reached XP level 2. HP: 15/15 MP: 4/8
+   342 | D:1      | Reached skill level 5 in Forgecraft
+   711 | D:1      | Reached XP level 3. HP: 19/19 MP: 6/9
+  1205 | D:2      | Slain by a ribbon worm
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      dpeg_arrival_three_bigger_balls, layout_basic,
+          minmay_worlds_worst_comb
+D:2:      layout_loops_ring, minivault_26, minmay_pentomino_w4
+
+Skill      XL: |  1  2  3 |
+---------------+----------+-----
+Forgecraft     |     5    |  5,1
+Stealth        |        3 |  3,1
+Fighting       |          |  0,1
+Armour         |          |  0,3
+Dodging        |          |  2,5
+Spellcasting   |          |  3,4
+
+Action                     || total
+---------------------------++-------
+  Melee: Mace              ||    25
+   Cast: Kinetic Grapnel   ||    69
+ Armour: Robe              ||     5
+         Ring mail         ||    28
+  Dodge: Dodged            ||    18
+

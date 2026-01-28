@@ -1,0 +1,168 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (console) character file.
+
+Game seed: 10013479933120975077
+
+Wokkabeng the Conjurer (Deep Elf Conjurer)           Turns: 497, Time: 00:07:58
+
+Health: 10/10      AC:  2    Str:  4    XL:     1   Next: 83%
+Magic:  6/6        EV: 11    Int: 22    God:    
+Gold:   55         SH:  0    Dex: 13    Spells: 5/6 levels left
+
+rFire   . . .        (no weapon)
+rCold   . . .        (no shield)
+rNeg    . . .        a - +0 robe
+rPois   .            (no helmet)
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    .            (no boots)
+Will    .....        (no amulet)
+Stlth   ++           (no ring)
+HPRegen 0.21/turn    (no ring)
+MPRegen 0.20/turn
+
+%: no passive effects
+@: no status effects
+A: magic regeneration
+a: no special abilities
+
+
+You are on level 2 of the Dungeon.
+You have visited 1 branch of the dungeon, and seen 2 of its levels.
+
+You have collected 55 gold pieces.
+
+Inventory:
+
+Armour
+ a - a +0 robe (worn)
+ d - a +0 pair of gloves
+ h - a +0 pair of gloves
+Talismans
+ g - a serpent talisman
+Scrolls
+ f - a scroll labelled HAAKHEOVID
+Potions
+ b - a potion of magic
+ c - a brown potion
+ e - a fuming grey potion
+
+
+   Skills:
+ + Level 2,4 Dodging
+ + Level 2,8 Stealth
+ + Level 3,0 Spellcasting
+ + Level 4,6 Conjurations
+
+
+You have 5 spell levels left.
+You know the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           92%        1d7       1%          1
+
+Your spell library contains the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Searing Ray              Conj           46%        2d6       2%          2
+ Sandblast                Erth           6%         2d5       12%         1
+ Stone Arrow              Conj/Erth      26%        3d8       14%         3
+ Passwall                 Erth           3%         N/A       36%         3
+ Fulminant Prism          Conj/Alch      6%         3d7       43%         4
+ Iskenderun's Mystic Bla  Conj/Tloc      13%        2d5 (+2d2 43%         4
+ Animate Armour           Summ/Erth      6%         N/A       77%         4
+ Hellfire Mortar          Fire/Erth      1%         3d11      100%        7
+ Lehudib's Crystal Spear  Conj/Erth      6%         10d3      100%        8
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (2/15)            
+
+Altars:
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+Aim: an endoplasm (asleep, 100% to hit)
+The magic dart hits the endoplasm!
+You kill the endoplasm!
+A ball python is nearby!
+Casting: Magic Dart (safe; 1% risk of failure)
+Confirm with . or Enter, or press ? or * to list all spells.
+Aiming: Magic Dart (safe; 1% risk of failure)
+Press: ? - help, Shift-Dir - straight line, f - ball python
+Aim: a ball python (asleep, 100% to hit)
+The magic dart hits the ball python.
+You kill the ball python!
+Magic restored.
+You now have 31 gold pieces (gained 8).
+You now have 39 gold pieces (gained 8).
+Found a stone staircase leading down.
+Found a pair of gloves.
+You see here a +0 pair of gloves.
+You see here a +0 pair of gloves.
+h - a +0 pair of gloves
+Found a stone staircase leading down.
+You now have 48 gold pieces (gained 9).
+You now have 55 gold pieces (gained 7).
+Key pressed, stopping explore.
+Okay, then.
+Sorry, you're not good enough to have a special ability.
+Move the cursor to view the level map, or type ? for a list of commands.
+Returning to the game...
+There is a stone staircase leading down here.
+You climb downwards.
+Found a spear. Found an escape hatch in the floor.
+There is a stone staircase leading up here.
+You see here a +0 spear.
+Aiming: Magic Dart (safe; 1% risk of failure)
+Press: ? - help, Q - select action
+Shift-Dir - straight line, f - you
+Okay, then.
+Welcome back, Wokkabeng the Deep Elf Conjurer.
+Press ? for a list of commands and other information.
+Unknown command.
+Okay, then.
+Save game and return to main menu? 
+
+       #
+    ##.#
+   >..
+###.#
+#@..#
+#.###
+#<#
+###
+
+
+There are no monsters in sight!
+
+Vanquished Creatures
+  A bat (D:1)
+  2 endoplasms (D:1)
+  A hobgoblin (D:1)
+  A ball python (D:1)
+  A rat (D:1)
+6 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Wokkabeng the Deep Elf Conjurer began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 6/6
+
+Illustrated notes
+
+Action                     || total
+---------------------------++-------
+  Melee: Unarmed           ||     4
+   Cast: Magic Dart        ||     9
+ Armour: Robe              ||     3
+  Dodge: Dodged            ||     3
+

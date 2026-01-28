@@ -1,0 +1,18 @@
+Crash caused by signal #15: Terminado
+
+Version: Dungeon Crawl Stone Soup 0.33.1
+Platform: unix
+Bits: 64
+Game mode: normal
+Tiles: yes
+
+Seed: 0, deterministic pregen: 1
+Command line: /home/guto/bin/crawl-tiles
+
+RC options:
+restart_after_game = true
+
+
+Crash caused by signal #15: Terminado
+
+Recursive crash.

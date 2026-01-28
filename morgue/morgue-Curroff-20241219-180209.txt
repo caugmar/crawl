@@ -1,0 +1,250 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (tiles) character file.
+
+Game seed: 13139533398111638938
+
+110 Curroff the Magician (level 4, -1/24 HPs)
+             Began as a Deep Elf Hedge Wizard on Dec 12, 2024.
+             Slain by a howler monkey (3 damage)
+             ... on level 3 of the Dungeon on Dec 19, 2024.
+             The game lasted 00:16:55 (3629 turns).
+
+Curroff the Magician (Deep Elf Hedge Wizard)        Turns: 3629, Time: 00:16:56
+
+Health: -1/24      AC:  3    Str:  7    XL:     4   Next: 61%
+Magic:  11/14      EV: 11    Int: 21    God:    
+Gold:   104        SH:  0    Dex: 14    Spells: 14/15 levels left
+
+rFire   . . .        a - +0 dagger
+rCold   . . .        (no shield)
+rNeg    . . .        s - +0 robe
+rPois   .            p - +1 hat
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    .            (no boots)
+Will    .....        (no amulet)
+Stlth   ++           (no ring)
+HPRegen 0.24/turn    (no ring)
+MPRegen 0.28/turn
+
+%: no passive effects
+@: no status effects
+A: magic regeneration
+a: no special abilities
+
+
+You were on level 3 of the Dungeon.
+You visited 1 branch of the dungeon, and saw 3 of its levels.
+
+You collected 104 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger (weapon)
+Missiles
+ r - a throwing net
+Armour
+ b - a +0 robe
+ c - a +0 hat
+ p - a +1 hat (worn)
+ s - a +0 robe (worn)
+Talismans
+ i - a beast talisman
+Scrolls
+ g - a scroll of poison {unknown}
+ h - a scroll of amnesia {unknown}
+ j - 2 scrolls of teleportation {unknown}
+ l - a scroll of butterflies {unknown}
+ m - 2 scrolls of vulnerability {unknown}
+ n - a scroll of noise {unknown}
+ o - 2 scrolls of fear {unknown}
+ t - a scroll of revelation {unknown}
+Potions
+ d - a potion of magic
+ f - 2 potions of heal wounds
+ k - a potion of invisibility {unknown}
+ q - a potion of degeneration
+
+
+   Skills:
+ + Level 0,1 Fighting
+ + Level 2,6 Dodging
+ + Level 2,9 Stealth
+ + Level 6,1 Spellcasting
+ + Level 3,6 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,2 Necromancy
+ + Level 1,1 Translocations
+
+
+You had 14 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           84%        1d7       2%          1
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Grave Claw               Necr           22%        2d8       9%          2
+ Blink                    Tloc           22%        N/A       10%         2
+ Call Imp                 Summ           22%        N/A       10%         2
+ Mephitic Cloud           Conj/Alch/Air  11%        N/A       19%         3
+ Tukima's Dance           Hex            6%         N/A       28%         3
+ Iskenderun's Mystic Bla  Conj/Tloc      16%        2d5 (+2d2 36%         4
+ Cigotuvi's Putrefaction  Necr/Air       9%         N/A       58%         4
+ Dimensional Bullseye     Hex/Tloc       4%         N/A       58%         4
+ Freezing Cloud           Conj/Ice/Air   5%         6-21      86%         5
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (3/15)            
+
+Altars:
+Xom
+
+Shops:
+D:2 :
+
+Annotations:
+D:3 Puj Aseu's ghost, amateur DEHW
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+The howler monkey closely misses you.
+The magic dart hits the howler monkey.
+The howler monkey is moderately wounded.
+The howler monkey hits you.
+The magic dart hits the howler monkey but does no damage.
+The howler monkey is moderately wounded.
+The howler monkey barely misses you.
+Puj Aseu's ghost mumbles some strange words.
+Puj Aseu's ghost blinks!
+The magic dart hits the howler monkey.
+The howler monkey is heavily wounded.
+The howler monkey misses you.
+The magic dart hits the howler monkey but does no damage.
+The howler monkey is heavily wounded.
+The howler monkey hits you.
+Puj Aseu's ghost says, "They lied to you. The Dungeon just goes down and down
+forever."
+Puj Aseu's ghost gestures wildly while chanting.
+Puj Aseu's ghost blinks! The howler monkey barely misses you.
+The magic dart hits the howler monkey.
+The howler monkey is severely wounded.
+The howler monkey hits you.
+You are too injured to fight recklessly!
+You are too injured to fight recklessly!
+The howler monkey barely misses you.
+Puj Aseu's ghost hits you.
+* * * LOW HITPOINT WARNING * * *
+Okay, then.
+As you read the scroll labelled INIWIH ECIE, it crumbles to dust.
+It is a scroll of identify.
+f - 2 potions of heal wounds
+The howler monkey closely misses you.
+Puj Aseu's ghost points at you and mumbles some strange words.
+The magic dart hits you.
+* * * LOW HITPOINT WARNING * * *
+The howler monkey hits you.
+* * * LOW HITPOINT WARNING * * *
+As you read the scroll of identify, it crumbles to dust.
+q - a potion of degeneration
+The howler monkey hits you.
+You die...
+
+.........#.............
+.........#...........÷#
+.........##########...#
+.........#        #>###
+........##        #....
+........#         #....
+........##        #....
+.........####     #....
+............#     #....
+....#######@#     #....
+....#§§§#.Wh#     #....
+....#§§§§...#     #....
+....# §§#..##     #....
+....# ######      #....
+#####             #....
+#                 ##...
+#                  ###.
+#                    #.
+#                    #.
+
+
+You could see a howler monkey and Puj Aseu's ghost.
+
+Vanquished Creatures
+  4 gnolls (D:3)
+  3 adders
+  2 ball pythons (D:2)
+  5 bats
+  3 endoplasms
+  A giant cockroach (D:1)
+  5 goblins
+  4 hobgoblins
+  4 jackals
+  6 kobolds
+  A quokka (D:2)
+  A frilled lizard (D:1)
+  5 rats
+44 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Curroff the Deep Elf Hedge Wizard began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+   462 | D:1      | Reached XP level 2. HP: 13/15 MP: 4/9
+   869 | D:1      | Reached skill level 5 in Spellcasting
+  1710 | D:2      | Found Jixyona's Book Emporium.
+  1753 | D:2      | Reached XP level 3. HP: 12/19 MP: 4/12
+  2800 | D:3      | Reached XP level 4. HP: 24/24 MP: 10/13
+  2963 | D:3      | Found a shimmering altar of Xom.
+  3080 | D:3      | Reached skill level 6 in Spellcasting
+  3350 | D:3      | Found a runed translucent door.
+  3350 | D:3      | Noticed Puj Aseu's ghost (amateur DEHW)
+  3628 | D:3      | HP: 1/24 [howler monkey (3)]
+  3629 | D:3      | Slain by a howler monkey
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      giann_horns, layout_loops_ring, serial_co_window_serial,
+          co_window_of_opportunity_a, co_window_paths_a, co_window_corner_a,
+          co_window_paths_a, co_window_paths_a, co_window_of_opportunity_a,
+          co_window_corner_a, co_window_cross_4, co_window_cross_4,
+          co_window_2corner, co_window_paths_c, co_window_4corner_a,
+          glass_columns_c, glass_columns_b, glass_columns_a, glass_columns_a
+D:2:      layout_basic, serial_shops, shop_fountains
+D:3:      layout_basic, xom_butterflies, ebering_ghost_inner_flame
+
+Skill      XL: |  1  2  3  4 |
+---------------+-------------+-----
+Spellcasting   |     5     6 |  6,1
+Conjurations   |        3    |  3,6
+Fighting       |             |  0,1
+Dodging        |             |  2,6
+Stealth        |             |  2,9
+Summonings     |             |  1,1
+Necromancy     |             |  1,2
+Translocations |             |  1,1
+
+Action                     |  1- 3 |  4- 6 || total
+---------------------------+-------+-------++-------
+  Melee: Dagger            |       |     1 ||     1
+   Cast: Magic Dart        |    85 |    30 ||   115
+    Use: Scroll            |       |     2 ||     2
+ Armour: Robe              |    11 |     8 ||    19
+  Dodge: Dodged            |    11 |    11 ||    22
+

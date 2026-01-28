@@ -1,0 +1,252 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (tiles) character file.
+
+Game seed: 9518255407133344842
+
+63 Usaweno the Magician (level 3, -1/17 HPs)
+             Began as a Deep Elf Hedge Wizard on Nov 18, 2024.
+             Was a Follower of Hepliaklqana.
+             Slain by a gnoll
+             ... wielding a +0 whip
+              (5 damage)
+             ... on level 3 of the Dungeon on Nov 19, 2024.
+             The game lasted 00:10:11 (1876 turns).
+
+Usaweno the Magician (Deep Elf Hedge Wizard)        Turns: 1876, Time: 00:10:12
+
+Health: -1/17      AC:  5    Str:  7    XL:     3   Next: 89%
+Magic:  2/12       EV: 11    Int: 20    God:    Hepliaklqana [*.....]
+Gold:   65         SH:  0    Dex: 14    Spells: 12/13 levels left
+
+rFire   . . .        a - +0 dagger
+rCold   . . .        (no shield)
+rNeg    . . .        b - +0 robe
+rPois   .            j - +2 hat
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    .            r - +0 pair of boots
+Will    +....        (no amulet)
+Stlth   ++           g - ring of willpower
+HPRegen 0.22/turn    (no ring)
+MPRegen 0.26/turn
+
+%: no passive effects
+@: no status effects
+A: reduced essence, magic regeneration
+a: Renounce Religion, Recall Ancestor, Ancestor Identity
+
+
+You were on level 3 of the Dungeon.
+You worshipped Hepliaklqana.
+Hepliaklqana was aware of your devotion.
+You visited 1 branch of the dungeon, and saw 3 of its levels.
+
+You collected 65 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger (weapon)
+Armour
+ b - a +0 robe (worn)
+ j - a +2 hat (worn)
+ r - a +0 pair of boots (worn)
+Jewellery
+ g - a ring of willpower (left hand)
+Talismans
+ n - a flux talisman
+Scrolls
+ c - 3 scrolls of teleportation {unknown}
+ e - 2 scrolls of revelation {unknown}
+ l - a scroll of fog {unknown}
+ m - a scroll of fear {unknown}
+ p - a scroll of poison {unknown}
+ q - a scroll of identify {unknown}
+Potions
+ d - a potion of magic
+ f - 2 potions of haste {unknown}
+ h - a potion of invisibility {unknown}
+ i - 2 potions of enlightenment {unknown}
+ k - 2 potions of mutation {unknown}
+ o - a potion of heal wounds {unknown}
+
+
+   Skills:
+ + Level 2,7 Dodging
+ + Level 3,1 Stealth
+ + Level 5,7 Spellcasting
+ + Level 2,9 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,2 Necromancy
+ + Level 1,1 Translocations
+
+
+You had 12 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           68%        1d6       3%          1
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Grave Claw               Necr           20%        2d8       10%         2
+ Blink                    Tloc           20%        N/A       11%         2
+ Call Imp                 Summ           20%        N/A       11%         2
+ Lesser Beckoning         Tloc           20%        N/A       11%         2
+ Ensorcelled Hibernation  Hex/Ice        10%        N/A       16%         2
+ Maxwell's Portable Pile  Tloc           10%        (3-9)d3   21%         3
+ Teleport Other           Tloc           10%        N/A       21%         3
+ Mephitic Cloud           Conj/Alch/Air  9%         N/A       22%         3
+ Passwall                 Erth           5%         N/A       32%         3
+ Swiftness                Air            5%         N/A       32%         3
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (3/15)            
+
+Altars:
+Hepliaklqana
+
+
+Innate Abilities, Weirdness & Mutations
+
+Your life essence is reduced to manifest your ancestor. (-10% HP)
+You regenerate magic rapidly.
+
+Message History
+
+The gnoll is severely wounded.
+The gnoll closely misses Buddaidgh.
+Buddaidgh hits the gnoll but does no damage.
+Buddaidgh avoids your attack. The magic dart hits the gnoll.
+You kill the gnoll!
+Buddaidgh closely misses the gnoll.
+Your Stealth skill increases to level 3!
+Buddaidgh avoids your attack. The magic dart hits the gnoll.
+The gnoll is heavily wounded.
+The gnoll hits Buddaidgh with a +0 halberd.
+The gnoll barely misses Buddaidgh.
+Buddaidgh hits the gnoll but does no damage.
+Buddaidgh avoids your attack. The magic dart hits the gnoll.
+The gnoll is severely wounded.
+The gnoll hits Buddaidgh with a +0 halberd!
+Buddaidgh is destroyed!
+The magic dart hits the gnoll.
+The gnoll is almost dead.
+The gnoll closely misses you.
+The magic dart hits the gnoll.
+You kill the gnoll!
+The gnoll hits you but does no damage.
+The magic dart hits the gnoll.
+The gnoll is lightly wounded.
+The gnoll closely misses you.
+The magic dart hits the gnoll.
+The gnoll is moderately wounded.
+The gnoll barely misses you. The gnoll hits you but does no damage.
+The magic dart hits the gnoll.
+The gnoll is severely wounded.
+The gnoll barely misses you. The gnoll hits you with a +0 whip.
+The magic dart hits the gnoll but does no damage.
+The gnoll is severely wounded.
+The gnoll hits you from afar with a +0 halberd!
+Ouch! That really hurt!
+* * * LOW HITPOINT WARNING * * *
+You are too injured to fight recklessly!
+The gnoll attacks as it pursues you! The gnoll hits you with a +0 whip.
+You die...
+Hepliaklqana delivers you to your ancestors.
+
+              ..##
+              ...
+             #..###.
+             .......
+             ).....#
+       #     ).....###
+       #.####......##.
+   #####.#@g.g.....##.
+   ...................
+..########.#########..
+......................
+......................
+......................
+......................
+................._....
+......................
+..........[...........
+
+
+You could see 2 gnolls.
+
+Vanquished Creatures
+  2 gnolls (D:3)
+  A ribbon worm (D:2)
+  4 ball pythons (D:1)
+  6 endoplasms (D:1)
+  5 goblins
+  4 hobgoblins (D:1)
+  2 quokkas
+  A bat (D:1)
+  3 frilled lizards
+  3 kobolds
+  3 rats
+34 creatures vanquished.
+
+Vanquished Creatures (collateral kills)
+  A ribbon worm (D:2)
+  An endoplasm (D:2)
+  A ball python (D:1)
+  A rat (D:2)
+4 creatures vanquished.
+
+Vanquished Creatures (others)
+  An ancestor (D:3)
+1 creature vanquished.
+
+Grand Total: 39 creatures vanquished
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Usaweno the Deep Elf Hedge Wizard began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+   239 | D:1      | Reached XP level 2. HP: 15/15 MP: 6/9
+   348 | D:1      | Reached skill level 5 in Spellcasting
+   642 | D:1      | Found a faded altar of an unknown god.
+   648 | D:1      | Prayed at the altar of an unknown god.
+   648 | D:1      | Became a worshipper of Hepliaklqana the Forgotten
+   648 | D:1      | Reached * piety under Hepliaklqana
+   700 | D:1      | Reached XP level 3. HP: 17/17 MP: 9/11
+  1373 | D:2      | Upgraded the game from 0.32.0 to 0.32.1
+  1802 | D:3      | Found a hazy altar of Hepliaklqana.
+  1876 | D:3      | Slain by a gnoll
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      eino_arrival_water_cross, layout_basic, ebering_ecumenical_altar_hall
+D:2:      layout_basic
+D:3:      cheibrodos_thug_alley, layout_basic, hellmonk_sif_muna_bookshelves,
+          overflow_temple_1_default, serial_shops,
+          nicolae_shop_tiny_real_fake_doors, kennysheep_pointless_box,
+          minmay_misc_feat_chi, minmay_misc_feat_diagonals
+
+Skill      XL: |  1  2  3 |
+---------------+----------+-----
+Spellcasting   |     5    |  5,7
+Stealth        |        3 |  3,1
+Dodging        |          |  2,7
+Conjurations   |          |  2,9
+Summonings     |          |  1,1
+Necromancy     |          |  1,2
+Translocations |          |  1,1
+
+Action                     || total
+---------------------------++-------
+   Cast: Magic Dart        ||    85
+ Invoke: Ancestor Identity ||     1
+ Armour: Robe              ||     8
+  Dodge: Dodged            ||     6
+

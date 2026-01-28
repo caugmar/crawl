@@ -1,0 +1,262 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (console) character file.
+
+Game seed: 8853139794279466539
+
+43 Xocziree the Magician (level 3, 0/19 HPs)
+             Began as a Deep Elf Hedge Wizard on Dec 17, 2024.
+             Was an Initiate of Ashenzari.
+             Slain by a sleepcap (12 damage)
+             ... on level 3 of the Dungeon.
+             The game lasted 00:14:54 (2973 turns).
+
+Xocziree the Magician (Deep Elf Hedge Wizard)       Turns: 2973, Time: 00:14:54
+
+Health: 0/19       AC:  3    Str:  7    XL:     3   Next: 37%
+Magic:  11/12      EV:  2    Int: 20    God:    Ashenzari [......]
+Gold:   45         SH:  0    Dex: 14    Spells: 12/13 levels left
+
+rFire   + . .        q - +0 club {Melee, Cun} (curse)
+rCold   + . .        (no shield)
+rNeg    . . .        x - +0 leather armour
+rPois   .            c - +0 hat
+rElec   .            s - scarf {rC+ rF+}
+rCorr   .            (no gloves)
+SInv    .            (no boots)
+Will    .....        z - amulet of regeneration
+Stlth   ++           (no ring)
+HPRegen 1.03/turn    (no ring)
+MPRegen 0.26/turn
+
+%: no passive effects
+@: sleeping
+A: magic regeneration
+a: Renounce Religion, Curse Item, Shatter the Chains
+
+
+You were on level 3 of the Dungeon.
+You worshipped Ashenzari.
+Ashenzari was noncommittal.
+You visited 1 branch of the dungeon, and saw 3 of its levels.
+
+You collected 127 gold pieces.
+You spent 82 gold pieces at shops.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger
+ m - a +0 short sword
+ p - a +0 short sword
+ q - the cursed +0 club of the Cursed Pleiades (weapon) {Melee, Cun}
+   (You took it off a goblin on level 2 of the Dungeon)   
+   It has a curse which improves the following skills:
+   Melee Combat: Short Blades, Long Blades, Axes, Maces & Flails, Polearms,
+   Staves and Unarmed Combat.
+   Cunning: Dodging and Stealth.
+Armour
+ b - a +0 robe
+ c - a +0 hat (worn)
+ s - a scarf of resistance (worn)
+ x - a +0 leather armour (worn)
+Jewellery
+ z - an amulet of regeneration (around neck)
+Talismans
+ n - a flux talisman
+ y - a beast talisman
+Scrolls
+ h - 2 scrolls of fog {unknown}
+ i - a scroll of revelation {unknown}
+ j - 2 scrolls of identify {unknown}
+ r - a scroll of poison {unknown}
+ t - a scroll of immolation {unknown}
+Potions
+ d - a potion of magic
+ e - a potion of might {unknown}
+ f - 2 potions of enlightenment {unknown}
+ g - a potion of haste {unknown}
+ k - 2 potions of brilliance {unknown}
+ l - a potion of curing {unknown}
+ o - a potion of resistance {unknown}
+ u - a potion of heal wounds
+ v - a potion of mutation {unknown}
+ w - a potion of cancellation {unknown}
+
+
+   Skills:
+ + Level 0,1 Maces & Flails
+ + Level 2,8(3,1) Dodging
+ + Level 2,8(3,1) Stealth
+ + Level 5,5 Spellcasting
+ + Level 2,6 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,2 Necromancy
+ + Level 1,1 Translocations
+
+
+You had 12 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           64%        1d6       5%          1
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Blink                    Tloc           18%        N/A       16%         2
+ Call Imp                 Summ           18%        N/A       16%         2
+ Grave Claw               Necr           20%        2d8       16%         2
+ Mephitic Cloud           Conj/Alch/Air  9%         N/A       34%         3
+ Dispel Undead            Necr           10%        3d9       69%         4
+ Martyr's Knell           Necr/Summ      10%        N/A       71%         4
+ Cigotuvi's Putrefaction  Necr/Air       7%         N/A       78%         4
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (3/15)            
+
+Altars:
+Ashenzari
+
+Shops:
+D:2 (([!*
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+Found a stone staircase leading up.
+There is a stone staircase leading up here.
+Found a dagger.
+An endoplasm and a sleepcap come into view.
+Found a black potion.
+The magic dart hits the sleepcap.
+The sleepcap is lightly damaged.
+The magic dart hits the sleepcap but does no damage.
+The sleepcap is lightly damaged.
+The magic dart hits the sleepcap but does no damage.
+The sleepcap is lightly damaged.
+The sleepcap closely misses you.
+There are monsters nearby!
+The magic dart hits the sleepcap.
+The sleepcap is moderately damaged.
+The endoplasm quivers.
+The sleepcap releases spores at you.
+The magic dart hits the sleepcap but does no damage.
+The sleepcap is moderately damaged.
+The sleepcap releases spores at you.
+The magic dart hits the sleepcap but does no damage.
+The sleepcap is moderately damaged.
+The sleepcap releases spores at you.
+You are engulfed in a cloud of soporific spores!
+You fall asleep.
+The sleepcap completely misses you.
+The sleepcap releases spores at you! You wake up.
+Ouch! That really hurt!
+* * * LOW HITPOINT WARNING * * *
+You are engulfed in a cloud of soporific spores!
+You are unaffected.
+The sleepcap attacks as it pursues you! The sleepcap releases spores at you.
+There is a stone staircase leading up here.
+The sleepcap releases spores at you.
+You are engulfed in a cloud of soporific spores!
+You fall asleep.
+You stop ascending the stairs.
+The sleepcap releases spores at you!
+Ouch! That really hurt!
+You die...
+
+.......<.....#       ####.########.
+.#####.>...#.#          #...)......
+ .........##.#          ##.#######.
+ #######..##.######      #.#
+     #............#      #.#
+     #............#      #.#
+     #....##......#      #J#
+     #....##.####.########f#
+     #....##.#  #.......##@#######
+     #....##.####....##...........
+     #....##........#.###...######
+     #.......####.#.......#.#
+     #..#.##.####.###.###...#
+     #...............## ##>##
+     ##...........########.#
+      ######...............#
+           #################
+
+
+You could see a sleepcap and an endoplasm.
+
+Vanquished Creatures
+  A dart slug (D:1)
+  A ribbon worm (D:2)
+  2 ball pythons
+  6 bats
+  6 endoplasms
+  A giant cockroach (D:1)
+  3 goblins
+  7 hobgoblins
+  A frilled lizard (D:2)
+  4 kobolds
+  3 rats (D:2)
+35 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Xocziree the Deep Elf Hedge Wizard began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+   668 | D:1      | Reached XP level 2. HP: 15/15 MP: 6/9
+  1072 | D:1      | Reached skill level 5 in Spellcasting
+  1493 | D:1      | Found a faded altar of an unknown god.
+  1503 | D:1      | Prayed at the altar of an unknown god.
+  1503 | D:1      | Became a worshipper of Ashenzari the Shackled
+  1657 | D:2      | Found Omusaz's Distillery.
+  1737 | D:2      | Reached XP level 3. HP: 19/19 MP: 5/11
+  2112 | D:2      | Bought a potion of heal wounds for 60 gold pieces
+  2369 | D:2      | Found Tamicwiu's General Store.
+  2382 | D:2      | Bought a +0 leather armour for 22 gold pieces
+  2519 | D:2      | Found Pilibrikk's Weapon Boutique.
+  2569 | D:2      | Found Amozyimen's Antique Armour Emporium.
+  2686 | D:2      | Found Erghaf's Weapon Shop.
+  2973 | D:3      | Slain by a sleepcap
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      dpeg_arrival_central, layout_loops_ring,
+          shapermc_ecumenical_altar_hornbeckon, serial_forest,
+          infiniplex_forest_diagonal, infiniplex_forest_straight_4,
+          infiniplex_forest_clump_long, infiniplex_forest_straight_2,
+          infiniplex_forest_lined_corner, infiniplex_forest_clump_long,
+          infiniplex_forest_straight_2
+D:2:      layout_basic, serial_shops, shop, shop, nicolae_shop_hallway_plus,
+          shop, shop, kennysheep_nub, chequers_serial_rivers_marsh
+D:3:      layout_loops_ring, serial_shops, shop, grunt_ministairs_15
+
+Skill      XL: |  1  2 |
+---------------+-------+-----
+Spellcasting   |     5 |  5,5
+Maces & Flails |       |  0,1
+Dodging        |       |  2,8
+Stealth        |       |  2,8
+Conjurations   |       |  2,6
+Summonings     |       |  1,1
+Necromancy     |       |  1,2
+Translocations |       |  1,1
+
+Action                     || total
+---------------------------++-------
+  Melee: Club              ||     9
+         Dagger            ||     4
+   Cast: Magic Dart        ||    89
+ Invoke: Curse Item        ||     1
+ Armour: Robe              ||    12
+         Leather armour    ||     8
+  Dodge: Dodged            ||    21
+

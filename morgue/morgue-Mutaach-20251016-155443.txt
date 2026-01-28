@@ -1,0 +1,255 @@
+ Dungeon Crawl Stone Soup version 0.33.1 (tiles) character file.
+
+Game seed: 4746736555818179859
+
+55 Mutaach the Grave Robber (level 3, -2/19 HPs)
+             Began as a Deep Elf Necromancer on Oct 16, 2025.
+             Slain by Sigmund
+             ... wielding a +0 scythe
+              (8 damage)
+             ... on level 3 of the Dungeon.
+             The game lasted 00:17:42 (2802 turns).
+
+Mutaach the Grave Robber (Deep Elf Necromancer)     Turns: 2802, Time: 00:17:43
+
+Health: -2/19      AC:  4    Str:  5    XL:     3   Next: 67%
+Magic:  10/10      EV: 10    Int: 21    God:    
+Gold:   118        SH:  0    Dex: 15    Spells: 8/9 levels left
+
+rFire   . . .        w - +0 trident
+rCold   . . .        (no offhand)
+rNeg    . . .        e - +0 leather armour
+rPois   .            (no helmet)
+rElec   .            (no cloak)
+rCorr   .            i - +0 pair of gloves
+SInv    .            (no boots)
+Will    .....        (no amulet)
+Stlth   ++           (no ring)
+HPRegen 0.23/turn    (no ring)
+MPRegen 0.24/turn
+
+%: no passive effects
+@: no status effects
+A: magic regeneration
+a: no special abilities
+
+
+You were on level 3 of the Dungeon.
+You visited 1 branch of the dungeon, and saw 3 of its levels.
+
+You collected 118 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger
+ m - a +0 short sword
+ w - a +0 trident (weapon)
+Armour
+ b - a +0 robe
+ e - a +0 leather armour (worn)
+ i - a +0 pair of gloves (worn)
+Jewellery
+ s - a ring of resist corrosion
+Scrolls
+ d - a scroll of enchant weapon {unknown}
+ g - 3 scrolls of identify {unknown}
+ h - 3 scrolls of teleportation {unknown}
+ k - a scroll of fog {unknown}
+ n - a scroll of noise {unknown}
+ r - a scroll of summoning {unknown}
+Potions
+ c - a potion of magic
+ f - a potion of berserk rage {unknown}
+ j - 2 potions of heal wounds {unknown}
+ l - 2 potions of moonshine {unknown}
+ o - a potion of mutation {unknown}
+ p - a potion of curing {unknown}
+ t - a potion of brilliance {unknown}
+ u - a potion of enlightenment {unknown}
+ v - a potion of haste {unknown}
+Talismans
+ q - a quill talisman
+
+
+   Skills:
+ + Level 0,2 Short Blades
+ + Level 1,0 Armour
+ + Level 2,5 Dodging
+ + Level 2,6 Stealth
+ + Level 3,7 Spellcasting
+ + Level 5,6 Necromancy
+
+
+You had 8 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Soul Splinter         Necr           100%       N/A       1%          1
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Grave Claw               Necr           54%        2d10      3%          2
+ Vampiric Draining        Necr           27%        2d7       6%          3
+ Animate Dead             Necr           27%        N/A       19%         4
+ Apportation              Tloc           6%         N/A       21%         1
+ Kinetic Grapnel          Frge           12%        1d4       21%         1
+ Poisonous Vapours        Alch/Air       12%        1d1       21%         1
+ Summon Small Mammal      Summ           12%        N/A       21%         1
+ Curse of Agony           Necr           27%        N/A       47%         5
+ Call Canine Familiar     Summ           3%         N/A       52%         3
+ Sigil of Binding         Hex            3%         N/A       52%         3
+ Dimensional Bullseye     Hex/Tloc       1%         N/A       89%         4
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (3/15)            
+
+Altars:
+
+Shops:
+D:2 =
+
+Annotations:
+D:3 Sigmund
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+You climb upwards.
+Your mindless puppet stays behind to rot.
+Reactivating autopickup.
+There is a stone staircase leading down here.
+You start resting.
+HP restored.
+You start waiting.
+Done waiting.
+You start waiting.
+Done waiting.
+You climb downwards.
+Level annotation: Sigmund
+There is a stone staircase leading up here.
+Casting: Soul Splinter (safe; 1% risk of failure)
+Confirm with . or Enter, or press ? or * to list all spells.
+You can't see any susceptible monsters within range! (Use Z to cast anyway.)
+Sigmund points at you and mumbles some strange words.
+The magic dart hits you!
+Things that are here:
+a +0 dagger; a kobold skeleton
+Casting: Soul Splinter (safe; 1% risk of failure)
+Confirm with . or Enter, or press ? or * to list all spells.
+Aiming: Soul Splinter (safe; 1% risk of failure)
+Press: ? - help, Shift-Dir - straight line
+Aim: Sigmund, wielding a +0 scythe and wearing a +0 robe (chance to affect:
+60%)
+Sigmund resists with significant effort.
+Things that are here:
+a +0 dagger; a kobold skeleton
+Sigmund gestures wildly while chanting.
+Sigmund flickers and vanishes!
+Deactivating autopickup; reactivate with Ctrl-A.
+There is a stone staircase leading up here.
+Casting: Soul Splinter (safe; 1% risk of failure)
+Confirm with . or Enter, or press ? or * to list all spells.
+You can't see any susceptible monsters within range! (Use Z to cast anyway.)
+Things that are here:
+a +0 dagger; a kobold skeleton
+You start resting. Something hits you!
+Something hits you!
+You die...
+
+.....
+.....
+.....
+ #...#########
+ #....(......##
+ #............#
+   #....).....#
+ # #....)@....#
+ #.#.(........#
+##.....########
+..........#
+.....÷..#.#
+...........#
+.........#..#
+.............
+.............
+######....!..
+
+
+There were no monsters in sight!
+
+Vanquished Creatures
+  2 adders (D:2)
+  3 endoplasms
+  2 bats
+  A frilled lizard (D:2)
+  A giant cockroach (D:3)
+  2 goblins
+  2 kobolds
+13 creatures vanquished.
+
+Vanquished Creatures (collateral kills)
+  A dart slug (D:2)
+  An endoplasm (D:1)
+  2 giant cockroaches (D:1)
+  5 hobgoblins
+  A quokka (D:1)
+  4 ball pythons
+  4 bats
+  A frilled lizard (D:2)
+  2 goblins
+  5 kobolds
+  3 rats
+29 creatures vanquished.
+
+Grand Total: 42 creatures vanquished
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Mutaach the Deep Elf Necromancer began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 6/6
+    41 | D:1      | Reached skill level 5 in Necromancy
+   316 | D:1      | Reached XP level 2. HP: 15/15 MP: 8/8
+  1522 | D:2      | Reached XP level 3. HP: 19/19 MP: 8/10
+  1850 | D:2      | Found Itti's Jewellery Boutique.
+  2120 | D:2      | Reached skill level 1 in Armour
+  2351 | D:3      | Noticed Sigmund
+  2802 | D:3      | Slain by Sigmund
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      roderic_crossed_star, layout_basic, minmay_misc_feat_tower
+D:2:      layout_loops_ring, serial_shops, nicolae_shop_rolling_square
+D:3:      layout_basic, mainiacjoe_overflow_catwalk, minmay_fractal_squares_5,
+          uniq_sigmund
+
+Skill      XL: |  1  2  3 |
+---------------+----------+-----
+Necromancy     |  5       |  5,6
+Armour         |        1 |  1,0
+Short Blades   |          |  0,2
+Dodging        |          |  2,5
+Stealth        |          |  2,6
+Spellcasting   |          |  3,7
+
+Action                     || total
+---------------------------++-------
+  Melee: Dagger            ||    27
+         Short sword       ||    19
+         Trident           ||    15
+   Cast: Soul Splinter     ||    54
+ Armour: Robe              ||     5
+         Leather armour    ||    74
+  Dodge: Dodged            ||    94
+

@@ -1,0 +1,200 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (console) character file.
+
+Game seed: 6056323468767822312
+
+21 Hydghiamm the Magician (level 2, -7/15 HPs)
+             Began as a Deep Elf Hedge Wizard on Nov 18, 2024.
+             Asphyxiated
+             ... on level 1 of the Dungeon.
+             The game lasted 00:04:31 (903 turns).
+
+Hydghiamm the Magician (Deep Elf Hedge Wizard)       Turns: 903, Time: 00:04:32
+
+Health: -7/15      AC:  2    Str:  7    XL:     2   Next: 65%
+Magic:  10/10      EV: 11    Int: 18    God:    
+Gold:   4          SH:  0    Dex: 14    Spells: 10/11 levels left
+
+rFire   . . .        a - +0 dagger
+rCold   . . .        (no shield)
+rNeg    . . .        b - +0 robe
+rPois   .            c - +0 hat
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    .            (no boots)
+Will    .....        (no amulet)
+Stlth   ++           e - ring of wizardry
+HPRegen 0.22/turn    (no ring)
+MPRegen 0.24/turn
+
+%: wizardry (x1)
+@: lethally poisoned (-7 -> -30), slowed, very slow
+A: magic regeneration
+a: no special abilities
+
+
+You were on level 1 of the Dungeon.
+You visited 1 branch of the dungeon, and saw 1 of its levels.
+
+You collected 4 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger (weapon)
+ f - a +0 short sword
+ g - a +0 whip
+Armour
+ b - a +0 robe (worn)
+ c - a +0 hat (worn)
+Jewellery
+ e - a ring of wizardry (left hand)
+Potions
+ d - a potion of magic
+
+
+   Skills:
+ + Level 2,8 Dodging
+ + Level 2,7 Stealth
+ + Level 5,0 Spellcasting
+ + Level 2,4 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,5 Necromancy
+ + Level 1,1 Translocations
+
+
+You had 10 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           52%        1d5       1%          1
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Grave Claw               Necr           18%        2d8       4%          2
+ Blink                    Tloc           16%        N/A       5%          2
+ Call Imp                 Summ           16%        N/A       5%          2
+ Mephitic Cloud           Conj/Alch/Air  7%         N/A       12%         3
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (1/15)            
+
+Altars:
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+You kill the quokka!
+You start resting.
+Magic restored.
+You start waiting.
+Done waiting.
+A rat comes into view.
+The magic dart hits the rat.
+You kill the rat!
+Magic restored.
+A kobold and a bat come into view.
+The kobold shouts!
+The bat moves out of view.
+The magic dart hits the kobold.
+You kill the kobold!
+Your Spellcasting skill increases to level 5!
+A goblin comes into view. It is wielding a +0 club and quivering curare-tipped
+darts.
+The magic dart hits the goblin.
+The goblin is heavily wounded.
+The goblin shouts! You hear an angry hiss.
+The goblin throws a curare-tipped dart. The curare-tipped dart hits you.
+You are lethally poisoned!
+You have difficulty breathing. You feel yourself slow down.
+Okay, then.
+Okay, then.
+You aren't carrying any scrolls.
+Unknown command.
+You feel very sick.
+The goblin throws a curare-tipped dart.
+The curare-tipped dart barely misses you.
+* * * LOW HITPOINT WARNING * * *
+You feel very sick.
+Memorise Blink, consuming 2 spell levels and leaving 8? 
+Your memorisation is interrupted.
+* * * LOW HITPOINT WARNING * * *
+You feel very sick.
+The goblin throws a curare-tipped dart. The curare-tipped dart hits you.
+You are more poisoned.
+You have difficulty breathing.
+Ouch! That really hurt!
+You die...
+
+   *,**   *,*,,,,,#........#*,#..............,,,,,
+   *,,*   *,,,,,,,#........##....#..........#**,*,
+   **,*   *#.*****#........###...##†........###...
+    *,*    #.*    #..............##.....###.###..#
+    *,*    #.*    #.........##...##..............#
+    *,*    #.#*####..............................#
+    *,***  *..*#.........##.........##.#........##
+   **,>,** *#.*#......#####.........##.#..########
+  **,,,..####.##@..#.#### #............#.####....#
+  *,,,,..g)..†....#.....# #......................#
+  *,,,,...###..####.....# #.........##...####....#
+***,,,,,,,* #..#  #.....# #.........*#...##....###
+*,,,,,,,,***#.## ##.....###.........###..#..######
+****,,,,,***..* *#..................# #....#######
+  *,,,,,,,*#.#**#.....#####.........# #...########
+  *,,,,,,,*..,,...)..#######.......#* #..#########
+  *,,,,,,,..#*##...............†..)#  #..#########
+
+
+You could see a goblin.
+
+Vanquished Creatures
+  A bat (D:1)
+  An endoplasm (D:1)
+  2 giant cockroaches (D:1)
+  2 goblins (D:1)
+  A hobgoblin (D:1)
+  4 kobolds (D:1)
+  3 quokkas (D:1)
+  2 ball pythons (D:1)
+  2 rats (D:1)
+18 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Hydghiamm the Deep Elf Hedge Wizard began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+   280 | D:1      | Reached XP level 2. HP: 15/15 MP: 4/9
+   891 | D:1      | Reached skill level 5 in Spellcasting
+   903 | D:1      | Asphyxiated
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      dpeg_arrival_arbitrary_c, layout_rooms, minmay_misc_feat_tiny,
+          minivault_14
+
+Skill      XL: |  1  2 |
+---------------+-------+-----
+Spellcasting   |     5 |  5,0
+Dodging        |       |  2,8
+Stealth        |       |  2,7
+Conjurations   |       |  2,4
+Summonings     |       |  1,1
+Necromancy     |       |  1,5
+Translocations |       |  1,1
+
+Action                     || total
+---------------------------++-------
+   Cast: Magic Dart        ||    36
+    Use: Scroll            ||     2
+  Dodge: Dodged            ||     1
+

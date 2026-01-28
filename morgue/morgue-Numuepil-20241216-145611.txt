@@ -1,0 +1,172 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (tiles) character file.
+
+Game seed: 4485923419882034316
+
+2 Numuepil the Magician (level 1, 0/10 HPs)
+             Began as a Deep Elf Hedge Wizard on Dec 16, 2024.
+             Slain by a jackal (2 damage)
+             ... on level 1 of the Dungeon.
+             The game lasted 00:01:04 (184 turns).
+
+Numuepil the Magician (Deep Elf Hedge Wizard)        Turns: 184, Time: 00:01:05
+
+Health: 0/10       AC:  2    Str:  7    XL:     1   Next: 33%
+Magic:  7/7        EV: 11    Int: 18    God:    
+Gold:   0          SH:  0    Dex: 14    Spells: 7/8 levels left
+
+rFire   . . .        a - +0 dagger
+rCold   . . .        (no shield)
+rNeg    . . .        b - +0 robe
+rPois   .            c - +0 hat
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    .            (no boots)
+Will    .....        (no amulet)
+Stlth   ++           (no ring)
+HPRegen 0.21/turn    (no ring)
+MPRegen 0.20/turn
+
+%: no passive effects
+@: no status effects
+A: magic regeneration
+a: no special abilities
+
+
+You were on level 1 of the Dungeon.
+You visited 1 branch of the dungeon, and saw 1 of its levels.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger (weapon)
+Missiles
+ f - 2 poisoned darts
+ g - 2 stones
+Armour
+ b - a +0 robe (worn)
+ c - a +0 hat (worn)
+
+
+   Skills:
+ + Level 2,4 Dodging
+ + Level 2,6 Stealth
+ + Level 4,4 Spellcasting
+ + Level 2,3 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,2 Necromancy
+ + Level 1,1 Translocations
+
+
+You had 7 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           48%        1d5       5%          1
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Grave Claw               Necr           16%        2d8       13%         2
+ Blink                    Tloc           14%        N/A       14%         2
+ Call Imp                 Summ           14%        N/A       14%         2
+ Mephitic Cloud           Conj/Alch/Air  6%         N/A       30%         3
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (1/15)            
+
+Altars:
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+The jackal is heavily wounded.
+The magic dart hits the jackal.
+The jackal is severely wounded.
+The magic dart hits the jackal.
+You kill the jackal!
+The magic dart hits the jackal but does no damage.
+The jackal misses you.
+The magic dart hits the jackal.
+The jackal is heavily wounded.
+The jackal bites you.
+You are out of magic!
+You hit the jackal but do no damage.
+The jackal is heavily wounded.
+The jackal bites you but does no damage.
+The jackal bites you.
+You miss the jackal.
+The jackal is heavily wounded.
+The jackal bites you.
+You hit the jackal but do no damage.
+The jackal is heavily wounded.
+The jackal bites you.
+* * * LOW HITPOINT WARNING * * *
+It was a potion of cancellation. You feel magically purged. The jackal barely
+misses you. The jackal misses you.
+Magic courses through your body. The jackal bites you.
+* * * LOW HITPOINT WARNING * * *
+You are too injured to fight recklessly!
+You are too injured to fight recklessly!
+You are too injured to fight recklessly!
+You are too injured to fight recklessly!
+The jackal bites you but does no damage.
+The jackal attacks as it pursues you! The jackal bites you.
+* * * LOW HITPOINT WARNING * * *
+The jackal closely misses you.
+Found 17 gold pieces.
+The jackal bites you but does no damage.
+The jackal bites you.
+* * * LOW HITPOINT WARNING * * *
+You see here a +0 dagger.
+The jackal attacks as it pursues you! The jackal bites you.
+You die...
+
+   #############
+   #......h@.$.#
+.###.#########.#
+.....####### #.#
+.##........# #.#
+  #.######.# #.#
+....#    #.# #.#
+†####    #.# #.#
+         #.# #.#
+         #.###.###
+         #.......#
+
+
+You could see a jackal.
+
+Vanquished Creatures
+  A goblin (D:1)
+  A jackal (D:1)
+2 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Numuepil the Deep Elf Hedge Wizard began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+   184 | D:1      | Slain by a jackal
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      lightli_arrival_quake, layout_loops_ring,
+          shapermc_ecumenical_altar_notcrosses, chequers_big_river
+
+Action                     || total
+---------------------------++-------
+  Melee: Dagger            ||     3
+   Cast: Magic Dart        ||     9
+    Use: Potion            ||     2
+ Armour: Robe              ||    11
+  Dodge: Dodged            ||     4
+

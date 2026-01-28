@@ -1,0 +1,240 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (tiles) character file.
+
+Game seed: 16062921519544060780
+
+118 Cabu the Magician (level 4, -8/24 HPs)
+             Began as a Deep Elf Hedge Wizard on Nov 13, 2024.
+             Mangled by a gnoll
+             ... wielding a +0 halberd
+              (9 damage)
+             ... on level 3 of the Dungeon.
+             The game lasted 00:11:13 (2733 turns).
+
+Cabu the Magician (Deep Elf Hedge Wizard)           Turns: 2733, Time: 00:11:13
+
+Health: -8/24      AC:  3    Str:  7    XL:     4   Next: 72%
+Magic:  14/14      EV: 10    Int: 21    God:    
+Gold:   96         SH:  4    Dex: 14    Spells: 15/16 levels left
+
+rFire   . . .        a - +0 dagger
+rCold   . . .        i - +0 buckler
+rNeg    . . .        w - +0 leather armour
+rPois   .            c - +0 hat
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    .            (no boots)
+Will    +....        (no amulet)
+Stlth   ++           k - ring of flight
+HPRegen 0.24/turn    (no ring)
+MPRegen 0.28/turn
+
+%: no passive effects
+@: enlightened, flying
+A: magic regeneration
+a: no special abilities
+
+
+You were on level 3 of the Dungeon.
+You visited 1 branch of the dungeon, and saw 3 of its levels.
+
+You collected 96 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger (weapon)
+ e - a +0 dagger
+ q - a +0 short sword
+ r - a +0 dagger
+Missiles
+ o - 26 stones
+Armour
+ b - a +0 robe
+ c - a +0 hat (worn)
+ f - a +0 robe
+ i - a +0 buckler (worn)
+ t - the +9 plate armour of Reason {Harm Rampage rElec rC-}
+   (You found it on level 2 of the Dungeon)   
+   
+   rC-:        It makes you vulnerable to cold.
+   rElec:      It insulates you from electricity.
+   Harm:       It increases damage dealt and taken.
+   Rampage:    It bestows one free step when moving towards enemies.
+ w - a +0 leather armour (worn)
+Magical Staves
+ n - a staff of air
+Jewellery
+ k - a ring of flight (left hand)
+Wands
+ v - a wand of flame (24)
+Scrolls
+ g - 4 scrolls of identify {unknown}
+ j - a scroll of immolation {unknown}
+ p - a scroll of fear {unknown}
+ s - a scroll of enchant armour {unknown}
+ u - a scroll of butterflies {unknown}
+ x - a scroll of blinking {unknown}
+Potions
+ m - a potion of attraction {unknown}
+ z - a potion of heal wounds {unknown}
+
+
+   Skills:
+ + Level 2,8 Dodging
+ + Level 2,7 Stealth
+ + Level 6,5 Spellcasting
+ + Level 3,2 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,2 Necromancy
+ + Level 1,1 Translocations
+
+
+You had 15 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           80%        1d7       6%          1
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Blink                    Tloc           22%        N/A       22%         2
+ Call Imp                 Summ           22%        N/A       22%         2
+ Grave Claw               Necr           24%        2d8       22%         2
+ Mephitic Cloud           Conj/Alch/Air  11%        N/A       41%         3
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (3/15)            
+
+Altars:
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+You block the gnoll's attack.
+The gnoll attacks as it pursues you! The gnoll hits you with a +0 whip.
+* * * LOW HITPOINT WARNING * * *
+It was a potion of enlightenment.
+You feel more buoyant.
+The gnoll barely misses you. The gnoll closely misses you.
+It was a potion of curing. You feel better.
+The gnoll hits you from afar with a +0 halberd.
+The magic dart hits the gnoll.
+The gnoll is heavily wounded.
+The gnoll barely misses you. x2
+The magic dart hits the gnoll.
+The gnoll is severely wounded.
+The gnoll barely misses you. x2
+The magic dart hits the gnoll.
+The gnoll is severely wounded.
+The gnoll hits you with a +0 whip. You block the gnoll's attack.
+You are too injured to fight recklessly!
+You are too injured to fight recklessly!
+You are too injured to fight recklessly!
+You are too injured to fight recklessly!
+You are too injured to fight recklessly!
+You feel better. You block the gnoll's attack.
+The gnoll hits you from afar with a +0 halberd!
+You are too injured to fight recklessly!
+The gnoll attacks as it pursues you! The gnoll hits you but does no damage.
+You hit the gnoll.
+The gnoll is almost dead.
+The gnoll hits you with a +0 whip. The gnoll barely misses you.
+You hit the gnoll.
+You kill the gnoll!
+You block the gnoll's attack.
+You are too injured to fight recklessly!
+The gnoll hits you from afar with a +0 halberd!
+* * * LOW HITPOINT WARNING * * *
+Things that are here:
+a +0 whip; a gnoll corpse
+Magic courses through your body.
+The gnoll hits you from afar with a +0 halberd!
+You die...
+
+  #.#.# #####.#
+  #.###.##..$.#
+ ##.....##....# ##
+##...#####....##.####
+.....................
+.................####
+##..[#####....####
+ #...#   #g.....#
+ #...#   #...####
+ #...#   #.@.#
+ #...#   #......#
+ #...#   #.......#
+         #.......#
+         #########
+
+
+You could see a gnoll.
+
+Vanquished Creatures
+  A bombardier beetle (D:3)
+  A gnoll (D:3)
+  2 adders (D:2)
+  7 ball pythons
+  2 bats (D:1)
+  8 endoplasms
+  4 giant cockroaches
+  2 goblins (D:1)
+  7 hobgoblins
+  4 jackals (D:1)
+  3 quokkas
+  A frilled lizard (D:2)
+  3 kobolds (D:2)
+  5 rats
+50 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Cabu the Deep Elf Hedge Wizard began the quest for the Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+   269 | D:1      | Reached skill level 5 in Spellcasting
+   390 | D:1      | Reached XP level 2. HP: 11/15 MP: 5/10
+  1136 | D:1      | Reached XP level 3. HP: 19/19 MP: 5/11
+  1734 | D:2      | Reached skill level 6 in Spellcasting
+  1771 | D:2      | Identified the +9 plate armour of Reason {Harm Rampage
+                  | rElec rC-}
+  2257 | D:2      | Reached XP level 4. HP: 24/24 MP: 11/14
+  2732 | D:3      | HP: 1/24 [gnoll/+0 halberd (8)]
+  2733 | D:3      | Mangled by a gnoll
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      heliophobic_arrival_dark_side_of_the_moon, layout_basic,
+          palyth_stone_intersect, roderic_roman_lattice
+D:2:      layout_basic, minmay_liquid_box, hangedman_decor_push
+D:3:      layout_basic, grunt_temple_overflow_cloverleaf
+
+Skill      XL: |  1  2  3  4 |
+---------------+-------------+-----
+Spellcasting   |  5     6    |  6,5
+Conjurations   |           3 |  3,2
+Dodging        |             |  2,8
+Stealth        |             |  2,7
+Summonings     |             |  1,1
+Necromancy     |             |  1,2
+Translocations |             |  1,1
+
+Action                     |  1- 3 |  4- 6 || total
+---------------------------+-------+-------++-------
+  Melee: Dagger            |     1 |     7 ||     8
+   Cast: Magic Dart        |   105 |    22 ||   127
+    Use: Potion            |       |     4 ||     4
+ Armour: Robe              |    10 |       ||    10
+         Plate armour      |     1 |       ||     1
+         Leather armour    |       |    11 ||    11
+  Dodge: Dodged            |    10 |    11 ||    21
+  Block: Buckler           |     3 |     4 ||     7
+

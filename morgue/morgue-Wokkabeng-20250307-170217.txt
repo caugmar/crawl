@@ -1,0 +1,148 @@
+ Dungeon Crawl Stone Soup version 0.28.0 (tiles) character file.
+
+Game seed: 10316610457968866288
+
+0 Wokkabeng the Magician (level 1, 10/10 HPs)
+             Began as a Deep Elf Hedge Wizard on Mar 7, 2025.
+             Quit the game on level 1 of the Dungeon.
+             The game lasted 00:00:32 (19 turns).
+
+Wokkabeng the Magician (Deep Elf Hedge Wizard)        Turns: 19, Time: 00:00:33
+
+Health: 10/10      AC:  2    Str:  7    XL:     1   Next: 0%
+Magic:  7/7        EV: 12    Int: 18    God:    
+Gold:   0          SH:  0    Dex: 14    Spells: 7/8 levels left
+
+rFire   . . .      SeeInvis .   a - +0 dagger
+rCold   . . .      Faith    .   (no shield)
+rNeg    . . .      Spirit   .   b - +0 robe
+rPois   .          Reflect  .   c - +0 hat
+rElec   .          Harm     .   (no cloak)
+rCorr   .          Rampage  .   (no gloves)
+Will    .....                   (no boots)
+Stlth   ++........              (no amulet)
+HPRegen 0.03/turn               (no ring)
+MPRegen 0.10/turn               (no ring)
+
+@: no status effects
+A: no striking features
+a: no special abilities
+
+
+You were on level 1 of the Dungeon.
+You visited 1 branch of the dungeon, and saw 1 of its levels.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger (weapon)
+Armour
+ b - a +0 robe (worn)
+ c - a +0 hat (worn)
+
+
+   Skills:
+ + Level 2,4 Dodging
+ + Level 2,4 Stealth
+ + Level 4,4 Spellcasting
+ + Level 1,1 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,1 Translocations
+
+
+You had 7 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           28%        1d4       9%          1
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Slow                     Hex            12%        N/A       14%         1
+ Blink                    Tloc           14%        N/A       14%         2
+ Call Imp                 Summ           7%         N/A       14%         2
+ Conjure Flame            Conj/Fire      5%         6-21      34%         3
+ Mephitic Cloud           Conj/Pois/Air  5%         N/A       36%         3
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (1/15)            
+
+Altars:
+
+Message History
+
+Welcome, Wokkabeng the Deep Elf Hedge Wizard.
+The heart of this dungeon contains the astounding artefact, the Orb of Zot.
+Press ? for a list of commands and other information.
+Found a staircase leading out of the dungeon.
+Unknown command.
+Unknown command.
+There's something in the way.
+There's something in the way.
+WARNING: ABOUT TO ENTER EXPLORE MODE!
+In explore mode, death is optional.
+Once you set a character to explore mode, you can't switch back.
+If you continue, your game will not be scored!
+Do you really want to enter explore mode? (Confirm with "yes".) 
+Okay, then.
+You open the gate.
+There is an open gate here.
+There is an open gate here.
+Found a leather armour.
+You can't see any susceptible monsters within range! (Use Z to cast anyway.)
+Clearing level map.
+Unknown command.
+Unknown command.
+You aren't carrying any potions.
+Unknown command.
+Clearing level map.
+Unknown command.
+Unknown command.
+Unknown command.
+Unknown command.
+Are you sure you want to abandon this character and return to the main menu?
+(Confirm with "yes".) 
+
+....
+....
+.....
+[....
+......
+......###
+........##
+      #..#
+      ##.#
+       #.##
+       #@.#
+       ##.#
+        #.######
+        #.#8.#.#
+        #.#'#..#
+        #..'#.<#
+        ###'#..#
+          #8.#.#
+          ######
+
+
+There were no monsters in sight!
+
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Wokkabeng the Deep Elf Hedge Wizard began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+    19 | D:1      | Quit the game
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      saegor_arrival_simple_c, layout_basic,
+          hellmonk_ecumenical_altar_watching_god, minmay_splitting_lines,
+          minmay_octomino_j4
+

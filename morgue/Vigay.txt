@@ -1,0 +1,219 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (tiles) character file.
+
+Game seed: 9687766666183419681
+
+Vigay the Magician (Deep Elf Hedge Wizard)          Turns: 2002, Time: 00:11:33
+
+Health: 24/24      AC:  4    Str:  7    XL:     4   Next: 17%
+Magic:  14/14      EV: 11    Int: 21    God:    
+Gold:   150        SH:  5    Dex: 14    Spells: 14/15 levels left
+
+rFire   . . .        a - +0 dagger
+rCold   . . .        (no shield)
+rNeg    . . .        n - +0 leather armour
+rPois   .            k - +0 helmet
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    .            (no boots)
+Will    .....        g - amulet of reflection
+Stlth   ++           (no ring)
+HPRegen 0.24/turn    (no ring)
+MPRegen 0.28/turn
+
+%: reflection
+@: no status effects
+A: magic regeneration
+a: no special abilities
+
+
+You are on level 3 of the Dungeon.
+You have visited 1 branch of the dungeon, and seen 3 of its levels.
+
+You have collected 150 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger (weapon)
+ f - a +0 trident
+ s - a +0 broad axe
+ u - a +0 long sword
+Missiles
+ h - 2 boomerangs
+ j - 19 stones
+ t - 2 poisoned darts
+Armour
+ b - a +0 robe
+ c - a +0 hat
+ k - a +0 helmet (worn)
+ n - a +0 leather armour (worn)
+Magical Staves
+ r - a staff of fire
+Jewellery
+ g - an amulet of reflection (around neck)
+Scrolls
+ l - a scroll labelled REAQEK TAUTHIJ
+ m - 2 scrolls labelled LOKKOZAOQI
+ p - 2 scrolls labelled SICVEU BUHAOL
+Potions
+ d - a potion of magic
+ e - a sedimented amethyst potion
+ i - a sapphire potion
+ o - a pink potion
+ q - 3 bubbling puce potions
+
+
+   Skills:
+ + Level 0,1 Armour
+ + Level 3,0 Dodging
+ + Level 2,6 Stealth
+ + Level 6,2 Spellcasting
+ + Level 2,5 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,5 Necromancy
+ + Level 1,1 Translocations
+
+
+You have 14 spell levels left.
+You know the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           68%        1d6       4%          1
+
+Your spell library contains the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Grave Claw               Necr           24%        2d8       12%         2
+ Blink                    Tloc           22%        N/A       14%         2
+ Call Imp                 Summ           22%        N/A       14%         2
+ Ensorcelled Hibernation  Hex/Ice        12%        N/A       22%         2
+ Mephitic Cloud           Conj/Alch/Air  10%        N/A       30%         3
+ Passwall                 Erth           6%         N/A       38%         3
+ Swiftness                Air            6%         N/A       38%         3
+ Borgnjor's Vile Clutch   Necr/Erth      4%         N/A       96%         5
+ Alistair's Intoxication  Alch           4%         N/A       98%         5
+ Eringya's Noxious Bog    Alch           3%         4d6       100%        6
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (3/15)            
+
+Altars:
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+Magic restored.
+There is a stone staircase leading down here.
+You see here a bat corpse.
+There is a stone staircase leading down here.
+Found a long sword.
+Found 7 gold pieces.
+You see here a +0 long sword.
+You see here a +0 long sword.
+u - a +0 long sword
+You now have 139 gold pieces (gained 7).
+There are no items here.
+Found a stone staircase leading up.
+There is a stone staircase leading up here.
+j - 19 stones (gained 4)
+You now have 150 gold pieces (gained 11).
+You see here a +0 plate armour.
+You see here a +0 spear.
+Done exploring.
+Move the cursor to view the level map, or type ? for a list of commands.
+Returning to the game...
+Key pressed, stopping travel.
+You can't go down here!
+Move the cursor to view the level map, or type ? for a list of commands.
+Returning to the game...
+There is a stone staircase leading down here.
+You climb downwards.
+There is a stone staircase leading up here.
+You climb upwards.
+There is a stone staircase leading down here.
+Move the cursor to view the level map, or type ? for a list of commands.
+Returning to the game...
+Key pressed, stopping travel.
+There is an escape hatch in the ceiling here.
+You can't go down here!
+Move the cursor to view the level map, or type ? for a list of commands.
+Returning to the game...
+There is an escape hatch in the floor here.
+You slide downwards. The hatch slams shut behind you.
+You can't go up here!
+Sorry, you haven't seen any altar yet.
+
+ #..
+ ...
+ #.#
+ #.#
+ ..#
+ #.#
+ #.#
+ #@#
+ #..#
+ ...#
+###.#
+   ..
+   .#.
+   .#.
+   .# #
+
+
+There are no monsters in sight!
+
+Vanquished Creatures
+  4 adders (D:2)
+  2 dart slugs (D:1)
+  A ribbon worm (D:2)
+  2 ball pythons (D:1)
+  5 endoplasms
+  3 giant cockroaches
+  2 goblins (D:1)
+  5 hobgoblins
+  A quokka (D:1)
+  9 bats
+  A frilled lizard (D:1)
+  3 kobolds (D:1)
+38 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Vigay the Deep Elf Hedge Wizard began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+   259 | D:1      | Reached XP level 2. HP: 15/15 MP: 6/9
+   294 | D:1      | Reached skill level 5 in Spellcasting
+  1069 | D:2      | Reached XP level 3. HP: 19/19 MP: 7/11
+  1321 | D:2      | Reached skill level 6 in Spellcasting
+  1550 | D:2      | Reached XP level 4. HP: 24/24 MP: 10/14
+
+Illustrated notes
+
+Skill      XL: |  1  2  3 |
+---------------+----------+-----
+Spellcasting   |     5  6 |  6,2
+Dodging        |        3 |  3,0
+Armour         |          |  0,1
+Stealth        |          |  2,6
+Conjurations   |          |  2,5
+Summonings     |          |  1,1
+Necromancy     |          |  1,5
+Translocations |          |  1,1
+
+Action                     |  1- 3 |  4- 6 || total
+---------------------------+-------+-------++-------
+  Melee: Dagger            |     3 |       ||     3
+   Cast: Magic Dart        |    91 |     4 ||    95
+ Armour: Leather armour    |     7 |       ||     7
+  Dodge: Dodged            |    15 |       ||    15
+  Block: Other             |     6 |       ||     6
+

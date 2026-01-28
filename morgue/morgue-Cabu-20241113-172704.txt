@@ -1,0 +1,240 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (tiles) character file.
+
+Game seed: 13978745902628203681
+
+87 Cabu the Magician (level 4, -1/24 HPs)
+             Began as a Deep Elf Hedge Wizard on Nov 13, 2024.
+             Slain by a sleepcap (19 damage)
+             ... on level 5 of the Dungeon.
+             The game lasted 00:12:28 (2235 turns).
+
+Cabu the Magician (Deep Elf Hedge Wizard)           Turns: 2235, Time: 00:12:28
+
+Health: -1/24      AC:  6    Str:  7    XL:     4   Next: 28%
+Magic:  10/13      EV:  2    Int: 21    God:    
+Gold:   68         SH:  0    Dex: 20    Spells: 13/14 levels left
+
+rFire   + . .        s - +0 falchion
+rCold   . . .        h - +0 buckler
+rNeg    . . .        e - +0 leather armour
+rPois   .            t - +0 helmet
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    .            m - +1 pair of boots
+Will    .....        v - amulet of reflection
+Stlth   +++          r - ring of protection from fire
+HPRegen 0.24/turn    w - +6 ring of dexterity
+MPRegen 0.26/turn
+
+%: reflection
+@: sleeping, very slightly contaminated
+A: magic regeneration
+a: no special abilities
+
+
+You were on level 5 of the Dungeon.
+You visited 1 branch of the dungeon, and saw 4 of its levels.
+
+You collected 68 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger
+ f - a +0 short sword
+ s - a +0 falchion (weapon)
+ y - a +2 vampiric dagger
+Missiles
+ k - 9 stones
+Armour
+ b - a +0 robe
+ c - a +0 hat
+ e - a +0 leather armour (worn)
+ h - a +0 buckler (worn)
+ m - a +1 pair of boots (worn)
+ t - a +0 helmet (worn)
+Jewellery
+ q - an amulet of faith
+ r - a ring of protection from fire (left hand)
+ v - an amulet of reflection (around neck)
+ w - a +6 ring of dexterity (right hand)
+Scrolls
+ d - 7 scrolls of identify {unknown}
+ o - 5 scrolls of teleportation {unknown}
+ u - a scroll of acquirement {unknown}
+ x - a scroll of brand weapon {unknown}
+Potions
+ g - 2 potions of enlightenment {unknown}
+ i - a potion of curing {unknown}
+ j - 2 potions of lignification {unknown}
+ l - a potion of mutation {unknown}
+ n - 2 potions of brilliance {unknown}
+ p - 2 potions of heal wounds {unknown}
+ z - a potion of resistance {unknown}
+
+
+   Skills:
+ + Level 0,1 Fighting
+ + Level 2,5 Dodging
+ + Level 3,7 Stealth
+ + Level 5,6 Spellcasting
+ + Level 3,2 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,2 Necromancy
+ + Level 1,1 Translocations
+
+
+You had 13 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           76%        1d6       7%          1
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Blink                    Tloc           20%        N/A       24%         2
+ Call Imp                 Summ           20%        N/A       24%         2
+ Grave Claw               Necr           22%        2d8       24%         2
+ Scorch                   Fire           10%        2d5       36%         2
+ Mephitic Cloud           Conj/Alch/Air  10%        N/A       45%         3
+ Flame Wave               Conj/Fire      12%        2d6       78%         4
+ Summon Cactus Giant      Summ           5%         N/A       100%        6
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (3/15)            
+
+Altars:
+Nemelex Xobeh
+Wu Jian
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+You block the sleepcap's attack.
+You hit the sleepcap.
+The sleepcap is moderately damaged.
+The sleepcap closely misses you.
+You slash the sleepcap!
+The sleepcap is heavily damaged.
+You block the sleepcap's attack. The sleepcap releases spores at you.
+You are engulfed in a cloud of soporific spores!
+You fall asleep.
+The sleepcap completely misses you.
+The sleepcap releases spores at you but does no damage.
+The sleepcap barely misses you.
+The sleepcap releases spores at you. You wake up.
+You are engulfed in a cloud of soporific spores!
+You are unaffected.
+The magic dart hits the sleepcap.
+The sleepcap is heavily damaged.
+The sleepcap releases spores at you but does no damage.
+The magic dart hits the sleepcap but does no damage.
+The sleepcap is heavily damaged.
+The sleepcap closely misses you.
+The magic dart hits the sleepcap but does no damage.
+The sleepcap is heavily damaged.
+The sleepcap closely misses you.
+The sleepcap attacks as it pursues you! The sleepcap barely misses you.
+The sleepcap attacks as it pursues you! You block the sleepcap's attack.
+The magic dart hits the sleepcap.
+The sleepcap is severely damaged.
+The sleepcap closely misses you.
+You miscast Magic Dart.
+You are very lightly contaminated with residual magic.
+Nothing appears to happen. The sleepcap misses you.
+The magic dart hits the sleepcap.
+The sleepcap is severely damaged.
+The sleepcap releases spores at you.
+You are engulfed in a cloud of soporific spores!
+You fall asleep.
+The sleepcap releases spores at you!!
+Ouch! That really hurt!
+You die...
+
+                 ####
+            ######..
+#..######   #...##.#
+#.......#   #.#.##.###
+##.####.#####.#....#..
+     #..#.@f.........#
+     #.##.###.########
+     #....# #.........
+     ###### ##########
+
+
+You could see a sleepcap.
+
+Vanquished Creatures
+  3 adders (D:2)
+  2 ribbon worms (D:2)
+  3 dart slugs
+  6 ball pythons
+  6 endoplasms
+  2 giant cockroaches (D:2)
+  5 goblins
+  2 hobgoblins (D:1)
+  2 jackals (D:1)
+  2 quokkas
+  4 bats
+  4 frilled lizards
+  4 kobolds
+  4 rats
+49 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Cabu the Deep Elf Hedge Wizard began the quest for the Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+   116 | D:1      | Reached skill level 5 in Spellcasting
+   116 | D:1      | Reached XP level 2. HP: 15/15 MP: 6/10
+   741 | D:1      | Reached XP level 3. HP: 13/19 MP: 6/11
+  1637 | D:2      | Reached XP level 4. HP: 24/24 MP: 10/13
+  2079 | D:3      | Found an ornate altar of the Wu Jian Council.
+  2079 | D:3      | Found a sparkling altar of Nemelex Xobeh.
+  2180 | D:3      | You fall into a shaft and drop 2 floors!
+  2180 | D:5      | Entered Level 5 of the Dungeon
+  2235 | D:5      | Slain by a sleepcap
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      minmay_arrival_plants_in_alcoves, layout_loops_ring,
+          minmay_three_crescents
+D:2:      layout_loops_ring, kennysheep_generic_room_6
+D:3:      layout_basic, gammafunk_temple_overflow_statue, serial_shops,
+          nicolae_shop_hallway_stairs, nicolae_shop_real_fake_doors, shop,
+          nicolae_shop_bloodbath_and_beyond
+D:5:      layout_basic, lexackson_kobold_supper, uniq_menkaure
+
+Skill      XL: |  1  2  3  4 |
+---------------+-------------+-----
+Spellcasting   |  5          |  5,6
+Stealth        |        3    |  3,7
+Conjurations   |           3 |  3,2
+Fighting       |             |  0,1
+Dodging        |             |  2,5
+Summonings     |             |  1,1
+Necromancy     |             |  1,2
+Translocations |             |  1,1
+
+Action                     |  1- 3 |  4- 6 || total
+---------------------------+-------+-------++-------
+  Melee: Dagger            |     3 |       ||     3
+         Short sword       |     5 |       ||     5
+         Falchion          |     5 |     2 ||     7
+   Cast: Magic Dart        |    99 |    36 ||   135
+    Use: Potion            |     1 |       ||     1
+   Stab: Sleeping          |     1 |       ||     1
+ Armour: Leather armour    |    20 |     8 ||    28
+  Dodge: Dodged            |    26 |    10 ||    36
+  Block: Buckler           |     3 |     6 ||     9
+

@@ -1,0 +1,222 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (console) character file.
+
+Game seed: 2856165146710528027
+
+151 Icorununky the Covered (level 5, -4/46 HPs)
+             Began as a Mountain Dwarf Fighter on Nov 21, 2024.
+             Slain by a gnoll
+             ... wielding a +0 halberd
+              (6 damage)
+             ... on level 3 of the Dungeon.
+             The game lasted 00:15:23 (1898 turns).
+
+Icorununky the Covered (Mountain Dwarf Fighter)     Turns: 1898, Time: 00:15:24
+
+Health: -4/46      AC: 10    Str: 20 (21) XL:     5   Next: 10%
+Magic:  5/5        EV:  6    Int:  5 (8)  God:    
+Gold:   112        SH:  4    Dex:  8 (9)  Spells: 4/4 levels left
+
+rFire   . . .        a - +0 war axe
+rCold   . . .        c - +0 buckler
+rNeg    . . .        o - +0 chain mail
+rPois   +            (no helmet)
+rElec   .            (no cloak)
+rCorr   .            g - +0 pair of gloves
+SInv    .            (no boots)
+Will    .....        (no amulet)
+Stlth                n - ring of poison resistance
+HPRegen 0.27/turn    (no ring)
+MPRegen 0.09/turn
+
+%: no passive effects
+@: mighty
+A: runic magic, artefact enchanting
+a: no special abilities
+
+
+You were on level 3 of the Dungeon.
+You visited 1 branch of the dungeon, and saw 3 of its levels.
+
+You collected 112 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 war axe (weapon)
+Missiles
+ f - 16 stones (quivered)
+Armour
+ c - a +0 buckler (worn)
+ g - a +0 pair of gloves (worn)
+ o - a +0 chain mail (worn)
+Jewellery
+ n - a ring of poison resistance (left hand)
+Scrolls
+ k - a scroll of identify {unknown}
+ l - 2 scrolls of teleportation {unknown}
+ p - 2 scrolls of poison {unknown}
+ q - a scroll of revelation {unknown}
+ r - a scroll of fear {unknown}
+Potions
+ m - a potion of haste
+
+
+   Skills:
+ + Level 4,0 Fighting
+ + Level 3,6 Axes
+ + Level 0,2 Throwing
+ + Level 4,8 Armour
+ + Level 4,0 Shields
+
+
+You had 4 spell levels left.
+You didn't know any spells.
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Blink                    Tloc           0%         N/A       85%         2
+ Lesser Beckoning         Tloc           0%         N/A       85%         2
+ Momentum Strike          Conj/Tloc      0%         3d8       85%         2
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (3/15)            
+
+Altars:
+
+
+Innate Abilities, Weirdness & Mutations
+
+Your spellcasting is much less encumbered by armour.
+You can use scrolls of enchantment on lesser artefacts.
+
+Message History
+
+A gnoll comes into view. It is wielding a +0 whip.
+You block the gnoll's attack.
+The gnoll attacks as it pursues you! You block the gnoll's attack.
+You hit the gnoll but do no damage.
+The gnoll is severely wounded.
+The gnoll closely misses you.
+The gnoll hits you with a +2 flail of holy wrath.
+The gnoll hits you from afar with a +0 halberd!
+The gnoll hits you but does no damage.
+You hit the gnoll.
+You kill the gnoll!
+The gnoll hits you but does no damage.
+A gnoll comes into view. It is wielding a +0 club.
+Your Fighting skill increases to level 4!
+An orc comes into view. It is wielding a +0 dagger.
+The gnoll shouts!
+The gnoll barely misses you.
+You see here a +2 flail of holy wrath.
+You barely miss the gnoll. The gnoll barely misses you.
+You barely miss the gnoll. You closely miss the gnoll. The gnoll hits you with
+a +0 halberd.
+The gnoll closely misses you. The gnoll hits you with a +0 whip. The gnoll hits
+you with a +0 halberd!
+You hit the gnoll.
+The gnoll is moderately wounded.
+You slash the gnoll! The gnoll hits you with a +0 halberd. The gnoll hits you
+with a +0 whip.
+You slash the gnoll!
+The gnoll is almost dead.
+You hit the gnoll but do no damage. You barely miss the gnoll. You block the
+gnoll's attack.
+The gnoll hits you with a +0 halberd!
+* * * LOW HITPOINT WARNING * * *
+The gnoll hits you with a +0 club.
+* * * LOW HITPOINT WARNING * * *
+The gnoll hits you with a +0 halberd.
+* * * LOW HITPOINT WARNING * * *
+The gnoll hits you but does no damage.
+The gnoll attacks as it pursues you! The gnoll hits you with a +0 club.
+* * * LOW HITPOINT WARNING * * *
+The gnoll barely misses you.
+You feel very mighty all of a sudden.
+The gnoll hits you from afar with a +0 halberd.
+You die...
+
+ !. .            #
+.....            #.########
+#...#.    ###    #..<.....#
+......    ..#    ########.#
+ ..<#.#   #.#          ##)##
+ #.#...## #.#  ###### ##...##
+..#.....###.#  #....# #.....#
+ #....†..##.#  #.##.#######.#
+........gg@.####..#.#.....#.#
+##......o#g......##.#.#.#.#.#
+ ##.....###.#######.).#.#...#
+ ......## #.#     #####.#####
+###.###   #..         #.#
+ ...      ####        #.#
+ ##                   ...
+                      ###
+
+
+You could see 3 gnolls and an orc.
+
+Vanquished Creatures
+  Natasha (thrice) (D:2)
+  A gnoll (D:3)
+  3 adders (D:2)
+  A dart slug (D:2)
+  3 ribbon worms (D:2)
+  A bat (D:3)
+  2 endoplasms
+  6 goblins (D:2)
+  5 hobgoblins
+  3 ball pythons (D:2)
+  2 frilled lizards
+  3 kobolds
+  A rat (D:1)
+34 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Icorununky the Mountain Dwarf Fighter began the quest for
+                  | the Orb.
+     0 | D:1      | Reached XP level 1. HP: 19/19 MP: 1/1
+   631 | D:2      | Reached XP level 2. HP: 17/26 MP: 2/2
+   787 | D:2      | Reached XP level 3. HP: 31/31 MP: 3/3
+   932 | D:2      | Noticed Natasha
+   957 | D:2      | Killed Natasha
+   958 | D:2      | Reached XP level 4. HP: 26/40 MP: 4/4
+  1259 | D:2      | Noticed Natasha
+  1271 | D:2      | Killed Natasha
+  1317 | D:2      | Noticed Natasha
+  1326 | D:2      | Killed Natasha
+  1852 | D:3      | Reached XP level 5. HP: 46/46 MP: 5/5
+  1897 | D:3      | HP: 2/46 [gnoll/+0 club (2)]
+  1898 | D:3      | Slain by a gnoll
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      matt_arrival_spirals, layout_rooms
+D:2:      layout_basic, uniq_natasha
+D:3:      layout_loops_ring, chequers_ecumenical_altar_simple_redux,
+          minmay_misc_feat_ornament
+
+Skill      XL: |  1  2  3  4  5 |
+---------------+----------------+-----
+Armour         |        4       |  4,8
+Axes           |           3    |  3,6
+Shields        |           4    |  4,0
+Fighting       |              4 |  4,0
+Throwing       |                |  0,2
+
+Action                     |  1- 3 |  4- 6 || total
+---------------------------+-------+-------++-------
+  Melee: War axe           |    62 |    56 ||   118
+  Throw: Stone             |    10 |       ||    10
+    Use: Potion            |       |     6 ||     6
+ Armour: Scale mail        |    61 |    14 ||    75
+         Chain mail        |       |    47 ||    47
+  Dodge: Dodged            |    32 |    19 ||    51
+  Block: Buckler           |    18 |    18 ||    36
+

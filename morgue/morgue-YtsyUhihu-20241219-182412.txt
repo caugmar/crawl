@@ -1,0 +1,214 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (tiles) character file.
+
+Game seed: 2420677154777925638
+
+11 Ytsy Uhihu the Magician (level 2, -2/15 HPs)
+             Began as a Deep Elf Hedge Wizard on Dec 19, 2024.
+             Killed by nerve-wracking pain
+             ... invoked by Jessica
+              (12 damage)
+             ... on level 2 of the Dungeon.
+             The game lasted 00:06:50 (935 turns).
+
+Ytsy Uhihu the Magician (Deep Elf Hedge Wizard)      Turns: 935, Time: 00:06:50
+
+Health: -2/15      AC:  2    Str:  7    XL:     2   Next: 13%
+Magic:  8/10       EV: 11    Int: 18    God:    
+Gold:   22         SH:  0    Dex: 14    Spells: 8/11 levels left
+
+rFire   . . .        a - +0 dagger
+rCold   . . .        (no shield)
+rNeg    . . .        b - +0 robe
+rPois   .            c - +0 hat
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    .            (no boots)
+Will    .....        j - amulet of regeneration
+Stlth   ++           (no ring)
+HPRegen 1.02/turn    (no ring)
+MPRegen 0.24/turn
+
+%: no passive effects
+@: very slightly contaminated
+A: magic regeneration
+a: no special abilities
+
+
+You were on level 2 of the Dungeon.
+You visited 1 branch of the dungeon, and saw 2 of its levels.
+
+You collected 22 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger (weapon)
+Armour
+ b - a +0 robe (worn)
+ c - a +0 hat (worn)
+Jewellery
+ j - an amulet of regeneration (around neck)
+Talismans
+ k - a maw talisman
+ l - a serpent talisman
+Scrolls
+ f - a scroll of immolation
+ g - a scroll of poison {unknown}
+ h - a scroll of enchant weapon {unknown}
+ i - a scroll of blinking {unknown}
+Potions
+ d - a potion of magic
+ e - 2 potions of attraction
+
+
+   Skills:
+ + Level 2,6 Dodging
+ + Level 2,4 Stealth
+ + Level 5,1 Spellcasting
+ + Level 2,1 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,2 Necromancy
+ + Level 1,1 Translocations
+
+
+You had 8 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           48%        1d5       5%          1
+b - Blink                 Tloc           16%        N/A       13%         2
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Grave Claw               Necr           18%        2d8       12%         2
+ Call Imp                 Summ           16%        N/A       13%         2
+ Ensorcelled Hibernation  Hex/Ice        8%         N/A       21%         2
+ Mephitic Cloud           Conj/Alch/Air  7%         N/A       28%         3
+ Passwall                 Erth           4%         N/A       36%         3
+ Swiftness                Air            4%         N/A       36%         3
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (2/15)            
+
+Altars:
+
+Annotations:
+D:2 Jessica
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+You can't go down here!
+You can't go down here!
+You can't go down here!
+You can't go down here!
+Unknown command.
+There is a faded altar of an unknown god here.
+Move the cursor to view the level map, or type ? for a list of commands.
+Returning to the game...
+There is an escape hatch in the floor here.
+You slide downwards. The hatch slams shut behind you.
+Level annotation: Jessica
+A hobgoblin comes into view.
+The hobgoblin shouts!
+The magic dart hits the hobgoblin.
+The hobgoblin is severely wounded.
+The magic dart hits the hobgoblin.
+The hobgoblin is almost dead.
+The magic dart hits the hobgoblin but does no damage.
+The hobgoblin is almost dead.
+The magic dart hits the hobgoblin.
+You kill the hobgoblin!
+You start resting.
+Magic restored.
+The magic dart hits Jessica.
+Jessica is lightly wounded.
+Jessica shouts!
+Jessica casts a spell.
+Jessica blinks!
+You miscast Magic Dart.
+You are very lightly contaminated with residual magic.
+Nothing appears to happen.
+Jessica gestures at you while chanting.
+You resist with some effort.
+The magic dart hits Jessica.
+Jessica is moderately wounded.
+Jessica hits you with a +0 club.
+Jessica gestures at you while chanting.
+Pain shoots through your body!
+Ouch! That really hurt!
+You die...
+
+       #####
+       #...#
+       #...#
+       #...#
+    #####.##
+#####.....#########
+...........@.......
+#####.###.@.#######
+    #.# #....#
+    ..# #....#
+   ###. ....##
+      ......#
+      #......
+      .......
+
+
+You could see Jessica.
+
+Vanquished Creatures
+  2 ball pythons (D:1)
+  2 bats (D:1)
+  2 goblins (D:1)
+  A hobgoblin (D:2)
+  2 frilled lizards (D:1)
+  A kobold (D:1)
+10 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Ytsy Uhihu the Deep Elf Hedge Wizard began the quest for
+                  | the Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+    65 | D:1      | Found a faded altar of an unknown god.
+   262 | D:1      | Reached skill level 5 in Spellcasting
+   507 | D:1      | Reached XP level 2. HP: 15/15 MP: 8/10
+   510 | D:1      | Learned a level 2 spell: Blink
+   832 | D:2      | Noticed Jessica
+   935 | D:2      | Killed from afar by Jessica
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      wander_arrival_peaceful_grave, layout_loops_ring,
+          hellmonk_ecumenical_altar_blasted
+D:2:      layout_rooms, basic_altar, uniq_jessica
+
+Skill      XL: |  1 |
+---------------+----+-----
+Spellcasting   |  5 |  5,1
+Dodging        |    |  2,6
+Stealth        |    |  2,4
+Conjurations   |    |  2,1
+Summonings     |    |  1,1
+Necromancy     |    |  1,2
+Translocations |    |  1,1
+
+Action                     || total
+---------------------------++-------
+   Cast: Magic Dart        ||    24
+    Use: Scroll            ||     2
+ Armour: Robe              ||     4
+   Form:                   ||     2
+         Serpent           ||     2
+

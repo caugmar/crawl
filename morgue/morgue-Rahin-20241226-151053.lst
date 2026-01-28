@@ -1,0 +1,174 @@
+Rahin
+
+Level 1 of the Dungeon
+(0, 0, D:1)
+  3 stones
+(3, -9, D:1)
+  a beast talisman
+(5, 1, D:1)
+  a +0 club
+  a quokka skeleton
+(6, 3, D:1)
+  a bat skeleton
+(8, -16, D:1)
+  a +0 spear
+(9, -24, D:1)
+  a ball python corpse (skeletalised by now)
+(22, -36, D:1)
+  a jackal skeleton
+(23, -34, D:1)
+  a jackal skeleton
+(24, -12, D:1)
+  a +0 robe
+(25, -18, D:1)
+  a rat corpse (skeletalised by now)
+(26, -33, D:1)
+  a jackal skeleton
+(26, -32, D:1)
+  a ball python skeleton
+(26, -31, D:1)
+  a rat skeleton
+(26, -29, D:1)
+  a bat skeleton
+(32, -27, D:1)
+  6 stones
+(32, -19, D:1)
+  a ball python corpse (skeletalised by now)
+(35, -12, D:1)
+  a +0 dagger
+(35, -6, D:1)
+  a +0 club
+(38, -34, D:1)
+  a bat skeleton
+(41, -30, D:1)
+  a hobgoblin skeleton
+(48, -21, D:1)
+  4 stones
+(52, -18, D:1)
+  a +0 spear
+
+Level 2 of the Dungeon
+[Shop] Ceosyu's Antique Armour Emporium
+  the +7 chain mail of Linoucuw {rCorr} (1406 gold)
+    rCorr:      It protects you from acid and corrosion.
+  a +0 scale mail (108 gold)
+  a +0 ring mail (108 gold)
+  a +0 robe (18 gold)
+  a +0 ring mail (108 gold)
+  a +0 robe (18 gold)
+(0, 0, D:2)
+  an adder skeleton
+(2, 30, D:2)
+  a rat corpse (skeletalised by now)
+(7, -4, D:2)
+  a quokka skeleton
+(15, 4, D:2)
+  a +0 club
+(16, 25, D:2)
+  a ball python skeleton
+(18, 17, D:2)
+  a +0 dagger
+  a goblin skeleton
+(18, 33, D:2)
+  a jackal corpse (skeletalised by now)
+(18, 35, D:2)
+  a +0 quarterstaff
+(21, -5, D:2)
+  a frilled lizard skeleton
+(21, -3, D:2)
+  an adder skeleton
+(23, -5, D:2)
+  a bat skeleton
+(27, 5, D:2)
+  5 poisoned darts
+(31, 5, D:2)
+  an adder corpse (skeletalised by now)
+(33, 7, D:2)
+  a +0 ring mail
+
+Level 3 of the Dungeon
+[Shop] Widwo's Armour Boutique
+  a +0 robe (7 gold)
+  a +2 robe (139 gold)
+  a +0 chain mail of willpower (126 gold)
+  a +0 robe (7 gold)
+  a +0 chain mail (49 gold)
+  a +0 ring mail (44 gold)
+  the +0 chain mail of Unambiguity {Will+ Str+5 Int+4 Stlth-} (380 gold)
+    Str+5:      It affects your strength (+5).
+    Int+4:      It affects your intelligence (+4).
+    Will+:      It increases your willpower.
+    Stlth-:     It makes you less stealthy.
+[Shop] Edgheah's Armour Emporium
+  the +2 troll leather armour "Mukker" {^Drain rElec Regen+ Int+6 Slay-4} (408 gold)
+    Int+6:      It affects your intelligence (+6).
+    Slay-4:     It affects your accuracy & damage with ranged weapons and melee
+    (-4).
+    rElec:      It insulates you from electricity.
+    Regen+:     It increases your rate of health regeneration.
+    ^Drain:     It drains your maximum health when unequipped.
+  a +0 leather armour (28 gold)
+  a +0 robe (9 gold)
+  a +0 scale mail (56 gold)
+  the +5 plate armour of the Vacuum {Dex+5} (917 gold)
+    Dex+5:      It affects your dexterity (+5).
+  the +0 chain mail of Goivyixt {rF+ rC+} (357 gold)
+    rF+:        It protects you from fire.
+    rC+:        It protects you from cold.
+  a +0 leather armour (28 gold)
+  a +0 chain mail (63 gold)
+  the +0 buckler "Aposeire" {+Inv Str+5} (406 gold)
+    Str+5:      It affects your strength (+5).
+    +Inv:       It lets you turn invisible.
+  a +2 chain mail of cold resistance (301 gold)
+[Shop] Renlorot's Antique Armour Boutique
+  a +0 leather armour (42 gold)
+  a +0 robe (14 gold)
+  a +0 robe (14 gold)
+  a +0 ring mail (84 gold)
+  a +3 ring mail of fire resistance (546 gold)
+  a +0 ring mail (84 gold)
+  a +1 ring mail of cold resistance (336 gold)
+[Shop] Anoskibir's Jewellery Shoppe
+  an amulet of reflection (420 gold)
+  a ring of magical power (280 gold)
+  a ring of positive energy (280 gold)
+  a +6 ring of dexterity (504 gold)
+  a ring of poison resistance (280 gold)
+  a ring of positive energy (280 gold)
+  a ring of willpower (350 gold)
+  an amulet of regeneration (420 gold)
+(0, 0, D:3)
+  a rat corpse (skeletalised by now)
+  a rat corpse (skeletalised by now)
+(3, 2, D:3)
+  6 curare-tipped darts
+(12, -5, D:3)
+  a +0 robe
+(35, 34, D:3)
+  an adder corpse (skeletalised by now)
+(35, 35, D:3)
+  a water moccasin corpse (skeletalised by now)
+(43, 41, D:3)
+  a bat skeleton
+(46, 18, D:3)
+  6 poisoned darts
+(46, 20, D:3)
+  a +0 robe
+(48, 41, D:3)
+  15 gold pieces
+(48, 42, D:3)
+  a +0 robe
+  11 gold pieces
+(48, 43, D:3)
+  11 gold pieces
+  a +0 dagger
+(51, 40, D:3)
+  4 gold pieces
+(51, 42, D:3)
+  15 gold pieces
+(52, 43, D:3)
+  11 gold pieces
+(56, 1, D:3)
+  a +0 ring mail
+

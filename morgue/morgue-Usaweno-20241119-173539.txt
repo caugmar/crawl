@@ -1,0 +1,204 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (tiles) character file.
+
+Game seed: 13045368218648544875
+
+17 Usaweno the Magician (level 2, -1/15 HPs)
+             Began as a Deep Elf Hedge Wizard on Nov 19, 2024.
+             Slain by a kobold
+             ... wielding a +3 dagger
+              (2 damage)
+             ... on level 1 of the Dungeon.
+             The game lasted 00:06:29 (518 turns).
+
+Usaweno the Magician (Deep Elf Hedge Wizard)         Turns: 518, Time: 00:06:30
+
+Health: -1/15      AC:  2    Str:  7    XL:     2   Next: 44%
+Magic:  9/9        EV: 11    Int: 18    God:    
+Gold:   37         SH:  0    Dex: 14    Spells: 6/10 levels left
+
+rFire   . . .        a - +0 dagger
+rCold   . . .        (no shield)
+rNeg    . . .        b - +0 robe
+rPois   .            c - +0 hat
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    .            (no boots)
+Will    .....        (no amulet)
+Stlth   ++           (no ring)
+HPRegen 0.22/turn    (no ring)
+MPRegen 0.22/turn
+
+%: no passive effects
+@: brilliant, attractive
+A: magic regeneration
+a: no special abilities
+
+
+You were on level 1 of the Dungeon.
+You visited 1 branch of the dungeon, and saw 1 of its levels.
+
+You collected 37 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger (weapon)
+ g - a +0 spear
+Armour
+ b - a +0 robe (worn)
+ c - a +0 hat (worn)
+Talismans
+ e - a beast talisman
+Scrolls
+ i - a scroll of identify {unknown}
+Potions
+ h - a potion of brilliance
+
+
+   Skills:
+ + Level 2,7 Dodging
+ + Level 2,7 Stealth
+ + Level 4,9 Spellcasting
+ + Level 2,3 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,3 Necromancy
+ + Level 1,1 Translocations
+
+
+You had 6 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           76%        1d6       4%          1
+b - Shock                 Conj/Air       52%        1d6       9%          1
+c - Blink                 Tloc           24%        N/A       13%         2
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Grave Claw               Necr           28%        2d9       12%         2
+ Call Imp                 Summ           24%        N/A       13%         2
+ Mephitic Cloud           Conj/Alch/Air  10%        N/A       28%         3
+ Swiftness                Air            6%         N/A       38%         3
+ Passage of Golubria      Tloc           12%        N/A       63%         4
+ Airstrike                Air            3%         2d(1-17)  80%         4
+ Silence                  Hex/Air        3%         N/A       98%         5
+ Lehudib's Crystal Spear  Conj/Erth      6%         10d3      100%        8
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (1/15)            
+
+Altars:
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+Casting: Magic Dart (safe; 4% risk of failure)
+Confirm with . or Enter, or press ? or * to list all spells.
+You blink. Found 2 stones.
+You see here 2 stones.
+You feel ready to blink again.
+The kobold hits you with a +3 dagger.
+The kobold attacks as it pursues you! The kobold hits you with a +3 dagger.
+* * * LOW HITPOINT WARNING * * *
+Casting: Blink (safe; 13% risk of failure)
+Confirm with . or Enter, or press ? or * to list all spells.
+You blink.
+You open the door.
+There is an open door here.
+Okay, then.
+You close the door. A kobold opens the door.
+You close the door. A kobold breaks down the door.
+You are too injured to fight recklessly!
+You feel ready to blink again.
+The kobold attacks as it pursues you! The kobold hits you with a +3 dagger.
+* * * LOW HITPOINT WARNING * * *
+The kobold attacks as it pursues you! The kobold hits you with a +3 dagger.
+* * * LOW HITPOINT WARNING * * *
+It was a potion of attraction.
+You feel attractive to monsters.
+The kobold closely misses you.
+It was a potion of brilliance.
+You feel clever all of a sudden.
+The kobold hits you with a +3 dagger.
+* * * LOW HITPOINT WARNING * * *
+Magic courses through your body. The kobold misses you.
+You are too injured to fight recklessly!
+The kobold attacks as it pursues you! The kobold hits you but does no damage.
+The kobold is attracted toward you.
+The kobold barely misses you.
+The kobold attacks as it pursues you! The kobold hits you with a +3 dagger.
+* * * LOW HITPOINT WARNING * * *
+Things that are here:
+a giant cockroach corpse; a rat corpse
+The kobold hits you with a +3 dagger.
+You die...
+
+    ..   #...#......#.#
+    #.   #.........##.#
+     ..  #.###........#
+..#  #.  #...[..#......
+..#  #.. #..#..........
+..#   #.##....#.#.#.#..
+..#   #..#.####.###.+..
+..#    #...####.###.#..
+..#    ###.......##.#..
+..#########@###..##....
+..........K††.#..##.#..
+.######.....#.#.....#..
+##    #.##....#........
+#   ###.##.#.........#.
+#   #.#................
+#   #.#.###.#.....#..#.
+#####...# #.#.#........
+'.....#.#####..........
+#.....#.#$.......#....#
+
+
+You could see a kobold.
+
+Vanquished Creatures
+  A dart slug (D:1)
+  2 endoplasms (D:1)
+  3 giant cockroaches (D:1)
+  A goblin (D:1)
+  A quokka (D:1)
+  A ball python (D:1)
+  2 kobolds (D:1)
+  4 rats (D:1)
+15 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Usaweno the Deep Elf Hedge Wizard began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+   303 | D:1      | Reached XP level 2. HP: 14/15 MP: 4/9
+   438 | D:1      | Learned a level 1 spell: Shock
+   441 | D:1      | Learned a level 2 spell: Blink
+   518 | D:1      | Slain by a kobold
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      pf_arrival_petrified_forest, layout_basic
+
+Action                     || total
+---------------------------++-------
+  Melee: Dagger            ||    17
+   Cast: Magic Dart        ||    38
+         Blink             ||     2
+    Use: Potion            ||     3
+ Armour: Robe              ||    24
+  Dodge: Dodged            ||    36
+   Form:                   ||     1
+         Beast             ||     1
+

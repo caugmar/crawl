@@ -1,0 +1,113 @@
+ Dungeon Sprint DCSS version 0.32.1 (tiles) character file.
+
+Game seed: 702004589528921208
+
+Icorununky the Magician (Deep Elf Hedge Wizard)        Turns: 3, Time: 00:00:03
+
+Health: 10/10      AC:  2    Str:  7    XL:     1   Next: 0%
+Magic:  7/7        EV: 11    Int: 18    God:    
+Gold:   0          SH:  0    Dex: 14    Spells: 7/8 levels left
+
+rFire   . . .        a - +0 dagger
+rCold   . . .        (no shield)
+rNeg    . . .        b - +0 robe
+rPois   .            c - +0 hat
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    .            (no boots)
+Will    .....        (no amulet)
+Stlth   ++           (no ring)
+HPRegen 0.21/turn    (no ring)
+MPRegen 0.20/turn
+
+%: no teleportation
+@: no status effects
+A: magic regeneration
+a: no special abilities
+
+
+You are in the Dungeon.
+You have visited 1 branch
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger (weapon)
+Armour
+ b - a +0 robe (worn)
+ c - a +0 hat (worn)
+Scrolls
+ i - a scroll of blinking
+Potions
+ d - 3 potions of magic
+ e - a potion of curing
+ f - a potion of heal wounds
+ g - a potion of haste
+ h - a potion of berserk rage
+
+
+   Skills:
+ + Level 2,4 Dodging
+ + Level 2,4 Stealth
+ + Level 4,4 Spellcasting
+ + Level 2,1 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,2 Necromancy
+ + Level 1,1 Translocations
+
+
+You have 7 spell levels left.
+You know the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           44%        1d5       6%          1
+
+Your spell library contains the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Grave Claw               Necr           16%        2d8       13%         2
+ Blink                    Tloc           14%        N/A       14%         2
+ Call Imp                 Summ           14%        N/A       14%         2
+ Mephitic Cloud           Conj/Alch/Air  6%         N/A       32%         3
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (1/1)             
+
+Altars:
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+Welcome, Icorununky the Deep Elf Hedge Wizard. [Dungeon Sprint]
+Press ? for a list of commands and other information.
+Found a staircase leading out of the dungeon.
+
+####
+#<.#
+#..+
+#..#
+#@.#
+#..#
+#..#
+#⌠⌠#
+####
+
+
+There are no monsters in sight!
+
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D        | Icorununky the Deep Elf Hedge Wizard began the quest for
+                  | the Orb.
+     0 | D        | Reached XP level 1. HP: 10/10 MP: 7/7
+
+Illustrated notes
+

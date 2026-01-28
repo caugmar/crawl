@@ -1,0 +1,258 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (tiles) character file.
+
+Game seed: 8463518796634539605
+
+215 Rahin the Magician (level 5, -5/28 HPs)
+             Began as a Deep Elf Hedge Wizard on Dec 26, 2024.
+             Killed by divine providence
+             ... invoked by an orc priest
+              (11 damage)
+             ... on level 3 of the Dungeon.
+             The game lasted 00:10:26 (2547 turns).
+
+Rahin the Magician (Deep Elf Hedge Wizard)          Turns: 2547, Time: 00:10:26
+
+Health: -5/28      AC:  5    Str:  7    XL:     5   Next: 60%
+Magic:  16/16      EV: 11    Int: 21    God:    
+Gold:   12         SH:  0    Dex: 14    Spells: 17/18 levels left
+
+rFire   . . .        a - +0 dagger
+rCold   . . .        (no shield)
+rNeg    . . .        s - +0 leather armour
+rPois   .            c - +0 hat
+rElec   .            u - +0 cloak
+rCorr   .            v - +0 pair of gloves
+SInv    .            (no boots)
+Will    .....        (no amulet)
+Stlth   ++           (no ring)
+HPRegen 0.24/turn    (no ring)
+MPRegen 0.30/turn
+
+%: no passive effects
+@: no status effects
+A: magic regeneration
+a: Convert to Beogh
+
+
+You were on level 3 of the Dungeon.
+You visited 1 branch of the dungeon, and saw 3 of its levels.
+
+You collected 209 gold pieces.
+You spent 197 gold pieces at shops.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger (weapon)
+Missiles
+ q - 14 stones
+Armour
+ b - a +0 robe
+ c - a +0 hat (worn)
+ s - a +0 leather armour (worn)
+ u - a +0 cloak (worn)
+ v - a +0 pair of gloves (worn)
+Scrolls
+ e - 2 scrolls of noise {unknown}
+ g - a scroll of amnesia {unknown}
+ h - 3 scrolls of enchant armour {unknown}
+ i - a scroll of poison {unknown}
+ k - a scroll of identify {unknown}
+ l - a scroll of teleportation {unknown}
+ m - a scroll of vulnerability {unknown}
+ t - a scroll of silence {unknown}
+Potions
+ d - a potion of magic
+ f - 2 potions of might {unknown}
+ j - a potion of curing {unknown}
+ n - a potion of invisibility {unknown}
+ o - 2 potions of brilliance {unknown}
+ p - a potion of haste {unknown}
+ r - a potion of attraction {unknown}
+
+
+   Skills:
+ + Level 0,1 Fighting
+ + Level 0,3 Armour
+ + Level 3,0 Dodging
+ + Level 3,0 Stealth
+ + Level 7,1 Spellcasting
+ + Level 3,8 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,2 Necromancy
+ + Level 1,1 Translocations
+
+
+You had 17 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           92%        1d7       2%          1
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Blink                    Tloc           24%        N/A       12%         2
+ Call Imp                 Summ           24%        N/A       12%         2
+ Grave Claw               Necr           24%        2d8       12%         2
+ Mephitic Cloud           Conj/Alch/Air  12%        N/A       22%         3
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (3/15)            
+
+Altars:
+Cheibriados
+Beogh
+
+Shops:
+D:2 [   D:3 [=[[
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+You kill the orc!
+The orc wizard gestures wildly while chanting.
+The orc wizard flickers and vanishes!
+Deactivating autopickup; reactivate with Ctrl-A.
+The magic dart hits the orc priest.
+The orc priest is moderately wounded.
+The magic dart hits the orc priest.
+The orc priest is moderately wounded.
+The orc priest calls down the wrath of Beogh upon you.
+Beogh smites you!
+The orc priest invokes the aid of Beogh against you.
+Pain shoots through your body!
+The orc priest shouts, "Beogh offers mercy even to people such as you. Join us
+and be reborn!"
+The orc priest threatens, "Beogh's wrath is as vast as their mercy. Make your
+choice!"
+(press Y on the ability menu to convert to Beogh)
+There are monsters nearby!
+You hear some strange, mumbled words.
+A puff of flame appears from out of thin air!
+The puff of flame hits you!
+* * * LOW HITPOINT WARNING * * *
+Okay, then.
+You bow before the missionary of Beogh.
+The orc priest hits you but does no damage.
+The orc priest shouts, "The Pantheon deserves no one's loyalty. Let us show you
+the true path!"
+The orc priest hits you with a +0 dagger.
+* * * LOW HITPOINT WARNING * * *
+The orc priest attacks as it pursues you!
+The orc priest barely misses you.
+You are too injured to fight recklessly!
+You barely miss the orc priest.
+The orc priest is moderately wounded.
+The orc priest closely misses you.
+You barely miss the orc priest.
+The orc priest is moderately wounded.
+The orc priest hits you with a +0 dagger.
+* * * LOW HITPOINT WARNING * * *
+The orc priest begins to cast a cantrip, but forgets the words!
+The orc priest calls down the wrath of Beogh upon you.
+Beogh smites you!
+You die...
+
+#.#†# #....#...#
+#...###....#...#
+#.....+....########
+#.#####...........#
+............##..#####
+##.####........##._$##
+...#  ##...÷.###$ß.ß.#
+####   ###.....#[..$.#
+       #......##$ß.ß$#
+      ##.#ß@..###...#
+      #.........##'#
+      #.ß.∩oß.##...#
+      ####<#.#####.#
+         #ß#.o..o..#
+         #.#.#######
+         #...#
+         #####
+
+
+You could see 2 orc priests.
+
+Vanquished Creatures
+  A water moccasin (D:3)
+  5 adders
+  2 ribbon worms
+  A dart slug (D:3)
+  An orc (D:3)
+  10 ball pythons
+  7 bats
+  4 endoplasms
+  2 giant cockroaches
+  4 goblins
+  5 hobgoblins
+  5 jackals
+  4 quokkas
+  2 frilled lizards
+  6 rats
+59 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Rahin the Deep Elf Hedge Wizard began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+    78 | D:1      | Reached XP level 2. HP: 12/15 MP: 1/9
+   156 | D:1      | Reached skill level 5 in Spellcasting
+   637 | D:1      | Reached XP level 3. HP: 19/19 MP: 9/11
+  1401 | D:2      | Reached skill level 6 in Spellcasting
+  1401 | D:2      | Reached XP level 4. HP: 21/24 MP: 9/14
+  1486 | D:2      | Found a snail-covered altar of Cheibriados.
+  1572 | D:2      | Found Ceosyu's Antique Armour Emporium.
+  1577 | D:2      | Bought a leather armour for 54 gold pieces
+  1946 | D:3      | Noticed a water moccasin
+  1967 | D:3      | Killed a water moccasin
+  1968 | D:3      | Reached skill level 7 in Spellcasting
+  1968 | D:3      | Reached XP level 5. HP: 18/28 MP: 4/16
+  2045 | D:3      | Found Widwo's Armour Boutique.
+  2057 | D:3      | Bought a +0 cloak for 49 gold pieces
+  2076 | D:3      | Found Edgheah's Armour Emporium.
+  2170 | D:3      | Found Renlorot's Antique Armour Boutique.
+  2412 | D:3      | Bought a pair of gloves for 94 gold pieces
+  2503 | D:3      | Found Anoskibir's Jewellery Shoppe.
+  2527 | D:3      | Found a roughly hewn altar of Beogh.
+  2547 | D:3      | Killed from afar by an orc priest
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      amcnicky_arrival_blooded_trapdoor, layout_loops_ring,
+          corexii_hall_statues_deadend, minmay_pentomino_w4
+D:2:      layout_loops_ring, basic_altar, serial_shops, shop
+D:3:      layout_basic, serial_shops, nicolae_shop_statue_plus, shop, shop,
+          shop, kennysheep_orc_chapel
+
+Skill      XL: |  1  2  3  4 |
+---------------+-------------+-----
+Spellcasting   |     5  6  7 |  7,1
+Conjurations   |           3 |  3,8
+Dodging        |           3 |  3,0
+Stealth        |           3 |  3,0
+Fighting       |             |  0,1
+Armour         |             |  0,3
+Summonings     |             |  1,1
+Necromancy     |             |  1,2
+Translocations |             |  1,1
+
+Action                     |  1- 3 |  4- 6 || total
+---------------------------+-------+-------++-------
+  Melee: Dagger            |    10 |     2 ||    12
+   Cast: Magic Dart        |    92 |    54 ||   146
+ Armour: Robe              |    26 |       ||    26
+         Leather armour    |       |    12 ||    12
+  Dodge: Dodged            |    14 |     9 ||    23
+

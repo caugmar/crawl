@@ -1,0 +1,7 @@
+type = normal
+name = Mutaach
+species = Deep Elf
+background = Conjurer
+fully_random = no
+default_manual_training = no
+quiver_menu_focus = false

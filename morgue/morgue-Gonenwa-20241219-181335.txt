@@ -1,0 +1,228 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (tiles) character file.
+
+Game seed: 1949666235131994869
+
+54 Gonenwa the Magician (level 3, -2/19 HPs)
+             Began as a Deep Elf Hedge Wizard on Dec 19, 2024.
+             Slain by an adder (3 damage)
+             ... on level 2 of the Dungeon.
+             The game lasted 00:10:44 (1623 turns).
+
+Gonenwa the Magician (Deep Elf Hedge Wizard)        Turns: 1623, Time: 00:10:46
+
+Health: -2/19      AC:  7    Str:  6 (7)  XL:     3   Next: 66%
+Magic:  21/21      EV: 10    Int: 17 (20) God:    
+Gold:   101        SH:  0    Dex: 12 (14) Spells: 12/13 levels left
+
+rFire   . . .        a - +1 dagger
+rCold   . . .        (no shield)
+rNeg    . . .        m - +1 leather armour
+rPois   .            c - +0 hat
+rElec   .            (no cloak)
+rCorr   .            l - +2 pair of gloves
+SInv    .            (no boots)
+Will    .....        (no amulet)
+Stlth   ++           e - ring of magical power
+HPRegen 0.23/turn    (no ring)
+MPRegen 0.34/turn
+
+%: no passive effects
+@: lethally poisoned (-2 -> -3)
+A: magic regeneration
+a: no special abilities
+
+
+You were on level 2 of the Dungeon.
+You visited 1 branch of the dungeon, and saw 3 of its levels.
+
+You collected 101 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +1 dagger (weapon)
+ g - a +0 sling
+ h - a +0 war axe
+ u - a +0 rapier
+Armour
+ b - a +0 robe
+ c - a +0 hat (worn)
+ f - a +0 helmet
+ l - a +2 pair of gloves (worn)
+ m - a +1 leather armour (worn)
+ v - a +0 hat
+Jewellery
+ e - a ring of magical power (left hand)
+Scrolls
+ n - a scroll of identify
+Potions
+ d - a potion of magic
+
+
+   Skills:
+ + Level 0,4 Armour
+ + Level 2,5 Dodging
+ + Level 2,5 Stealth
+ + Level 5,6 Spellcasting
+ + Level 3,0 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,2 Necromancy
+ + Level 1,1 Translocations
+
+
+You had 12 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           60%        1d6       6%          1
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Grave Claw               Necr           16%        2d8       19%         2
+ Blink                    Tloc           16%        N/A       21%         2
+ Call Imp                 Summ           16%        N/A       21%         2
+ Mephitic Cloud           Conj/Alch/Air  8%         N/A       38%         3
+ Cigotuvi's Putrefaction  Necr/Air       6%         N/A       85%         4
+ Freezing Cloud           Conj/Ice/Air   4%         6-21      98%         5
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (3/15)            
+
+Altars:
+
+Annotations:
+D:2 Ijyb
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+The frilled lizard bites you but does no damage.
+You feel sick. The adder bites you but does no damage. The frilled lizard
+barely misses you.
+You feel sick.
+You are no longer poisoned.
+The adder barely misses you.
+The frilled lizard bites you but does no damage.
+The quokka attacks as it pursues you! The quokka bites you.
+The quokka bites you.
+The adder bites you. The quokka attacks as it pursues you! The quokka barely
+misses you.
+The quokka bites you but does no damage.
+The adder bites you.
+* * * LOW HITPOINT WARNING * * *
+You are lethally poisoned!
+The adder poisons you!
+You see here a +0 helmet.
+f - a +0 helmet
+* * * LOW HITPOINT WARNING * * *
+You feel sick.
+The quokka bites you but does no damage.
+The adder barely misses you.
+You are too injured to fight recklessly!
+You are too injured to fight recklessly!
+You are too injured to fight recklessly!
+You are too injured to fight recklessly!
+As you read the scroll of enchant weapon, it crumbles to dust.
+Your +0 dagger glows red for a moment.
+* * * LOW HITPOINT WARNING * * *
+You feel sick. The quokka barely misses you. The adder closely misses you. The
+quokka barely misses you.
+You barely miss the adder.
+* * * LOW HITPOINT WARNING * * *
+You feel sick. The adder closely misses you.
+The quokka bites you but does no damage.
+The frilled lizard bites you but does no damage.
+You hit the adder.
+The adder is lightly wounded.
+* * * LOW HITPOINT WARNING * * *
+You feel sick. The adder closely misses you.
+The frilled lizard bites you but does no damage.
+The quokka barely misses you. The adder bites you.
+You die...
+
+...##...).....#
+...##.........#       .
+....#......^..#       .
+S##.#.........#       .
+.##.#.........#       .
+..............#       .
+###...........#       .
+  ###.........######  .
+    ###.....l......#
+      #...(@S..$.#    .
+   ........lr....#    #
+   ..............#    #
+   .............##
+   .......#####..#####.
+   ...............#....
+   .....)...........#
+   ..............>###
+        ..........#
+        ##........#
+
+
+You could see an adder, a quokka and 2 frilled lizards.
+
+Vanquished Creatures
+  An adder (D:2)
+  A ribbon worm (D:2)
+  2 dart slugs
+  2 ball pythons (D:1)
+  2 endoplasms
+  2 giant cockroaches
+  7 goblins
+  5 hobgoblins
+  4 kobolds
+  2 quokkas
+  4 bats (D:1)
+  A frilled lizard (D:1)
+  4 rats
+37 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Gonenwa the Deep Elf Hedge Wizard began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+   405 | D:1      | Reached skill level 5 in Spellcasting
+   414 | D:1      | Reached XP level 2. HP: 15/15 MP: 10/10
+  1197 | D:2      | Reached XP level 3. HP: 19/19 MP: 12/12
+  1498 | D:2      | Noticed Ijyb
+  1623 | D:2      | Slain by an adder
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      dpeg_arrival_snail, layout_basic
+D:2:      kennysheep_the_goblin_king, layout_basic, uniq_jessica, uniq_natasha
+D:3:      layout_basic, ebering_ecumenical_altar_webs, portal_sewer_entry_d
+
+Skill      XL: |  1  2  3 |
+---------------+----------+-----
+Spellcasting   |  5       |  5,6
+Conjurations   |        3 |  3,0
+Armour         |          |  0,4
+Dodging        |          |  2,5
+Stealth        |          |  2,5
+Summonings     |          |  1,1
+Necromancy     |          |  1,2
+Translocations |          |  1,1
+
+Action                     || total
+---------------------------++-------
+  Melee: Dagger            ||     9
+   Cast: Magic Dart        ||    85
+    Use: Potion            ||     7
+         Scroll            ||     5
+ Armour: Leather armour    ||    62
+  Dodge: Dodged            ||    59
+

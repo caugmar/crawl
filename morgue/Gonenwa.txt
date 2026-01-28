@@ -1,0 +1,215 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (tiles) character file.
+
+Game seed: 1949666235131994869
+
+Gonenwa the Magician (Deep Elf Hedge Wizard)        Turns: 1490, Time: 00:07:30
+
+Health: 19/19      AC:  6    Str:  7    XL:     3   Next: 42%
+Magic:  21/21      EV: 11    Int: 20    God:    
+Gold:   101        SH:  0    Dex: 14    Spells: 12/13 levels left
+
+rFire   . . .        a - +0 dagger
+rCold   . . .        (no shield)
+rNeg    . . .        m - +0 leather armour
+rPois   .            c - +0 hat
+rElec   .            (no cloak)
+rCorr   .            l - +2 pair of gloves
+SInv    .            (no boots)
+Will    .....        (no amulet)
+Stlth   ++           e - ring of magical power
+HPRegen 0.23/turn    (no ring)
+MPRegen 0.34/turn
+
+%: no passive effects
+@: no status effects
+A: magic regeneration
+a: no special abilities
+
+
+You are on level 2 of the Dungeon.
+You have visited 1 branch of the dungeon, and seen 2 of its levels.
+
+You have collected 101 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger (weapon)
+ g - a +0 sling
+ h - a +0 war axe
+ u - a +0 rapier
+Armour
+ b - a +0 robe
+ c - a +0 hat (worn)
+ l - a +2 pair of gloves (worn)
+ m - a +0 leather armour (worn)
+ v - a +0 hat
+Jewellery
+ e - a ring of magical power (left hand)
+Scrolls
+ j - a scroll labelled LAPHEE ZYLIGY
+ k - a scroll labelled LICLISCH LACUI
+ n - 2 scrolls labelled VOCSUH VAZXODGH
+ p - a scroll labelled KIRUDY INWORUMIME
+ q - a scroll labelled WOZUGA TYTY
+Potions
+ d - a potion of magic
+ f - a bubbling yellow potion
+ i - a bubbling green potion
+ o - a puce potion
+ r - a lumpy white potion
+ s - a bubbling coppery potion
+ t - a murky sapphire potion
+ w - a fizzy white potion
+
+
+   Skills:
+ + Level 0,1 Armour
+ + Level 2,5 Dodging
+ + Level 2,5 Stealth
+ + Level 5,6 Spellcasting
+ + Level 2,9 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,2 Necromancy
+ + Level 1,1 Translocations
+
+
+You have 12 spell levels left.
+You know the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           68%        1d6       4%          1
+
+Your spell library contains the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Grave Claw               Necr           20%        2d8       14%         2
+ Blink                    Tloc           20%        N/A       16%         2
+ Call Imp                 Summ           20%        N/A       16%         2
+ Mephitic Cloud           Conj/Alch/Air  9%         N/A       32%         3
+ Cigotuvi's Putrefaction  Necr/Air       8%         N/A       77%         4
+ Freezing Cloud           Conj/Ice/Air   4%         6-21      96%         5
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (2/15)            
+
+Altars:
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+The magic dart hits the kobold.
+The kobold is moderately wounded.
+The kobold shouts!
+The magic dart hits the kobold.
+You kill the kobold!
+You can't see any susceptible monsters within range! (Use Z to cast anyway.)
+s - a bubbling coppery potion
+A kobold comes into view. It is wielding a +0 dagger.
+The magic dart hits the kobold.
+The kobold is severely wounded.
+The kobold shouts!
+The magic dart hits the kobold.
+You kill the kobold!
+You now have 101 gold pieces (gained 18).
+t - a murky sapphire potion
+You see here a +0 rapier.
+u - a +0 rapier
+You see here a +0 dagger.
+Things that are here:
+a +0 short sword; a kobold corpse
+Found 6 stones.
+You see here 6 stones.
+Found a hat.
+Key pressed, stopping explore.
+Found a scroll labelled VOCSUH VAZXODGH.
+A dart slug comes into view.
+You see here a +0 hat.
+v - a +0 hat
+The magic dart hits the dart slug.
+The dart slug is lightly wounded.
+The magic dart hits the dart slug.
+The dart slug is heavily wounded.
+The magic dart hits the dart slug.
+You kill the dart slug!
+You can't see any susceptible monsters within range! (Use Z to cast anyway.)
+You start resting.
+Magic restored.
+n - 2 scrolls labelled VOCSUH VAZXODGH (gained 1)
+w - a fizzy white potion
+Key pressed, stopping explore.
+
+  #.............###
+  #..)..........# #
+  #.............# #
+  #.............# #
+  #######.#####.# #
+        #.......# #
+        ######### #
+                  #
+.##################
+.......@..........#
+.################.#
+  ###.....#######.#
+  #............##.#
+  #..†.........##.#
+  #............##.#
+  #...............#
+  #............####
+  #............#  #
+  #............#  #
+
+
+There are no monsters in sight!
+
+Vanquished Creatures
+  An adder (D:2)
+  2 dart slugs
+  2 ball pythons (D:1)
+  2 endoplasms
+  2 giant cockroaches
+  2 goblins (D:1)
+  5 hobgoblins
+  4 kobolds
+  2 quokkas
+  4 bats (D:1)
+  A frilled lizard (D:1)
+  4 rats
+31 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Gonenwa the Deep Elf Hedge Wizard began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+   405 | D:1      | Reached skill level 5 in Spellcasting
+   414 | D:1      | Reached XP level 2. HP: 15/15 MP: 10/10
+  1197 | D:2      | Reached XP level 3. HP: 19/19 MP: 12/12
+
+Illustrated notes
+
+Skill      XL: |  1 |
+---------------+----+-----
+Spellcasting   |  5 |  5,6
+Armour         |    |  0,1
+Dodging        |    |  2,5
+Stealth        |    |  2,5
+Conjurations   |    |  2,9
+Summonings     |    |  1,1
+Necromancy     |    |  1,2
+Translocations |    |  1,1
+
+Action                     || total
+---------------------------++-------
+   Cast: Magic Dart        ||    75
+ Armour: Leather armour    ||     8
+  Dodge: Dodged            ||     9
+

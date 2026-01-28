@@ -1,0 +1,193 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (console) character file.
+
+Game seed: 8547165528493971221
+
+19 Cabu the Magician (level 2, -2/15 HPs)
+             Began as a Deep Elf Hedge Wizard on Nov 18, 2024.
+             Slain by a quokka (4 damage)
+             ... on level 1 of the Dungeon.
+             The game lasted 00:10:41 (1412 turns).
+
+Cabu the Magician (Deep Elf Hedge Wizard)           Turns: 1412, Time: 00:10:42
+
+Health: -2/15      AC:  2    Str:  6 (7)  XL:     2   Next: 55%
+Magic:  9/9        EV: 11    Int: 16 (18) God:    
+Gold:   33         SH:  0    Dex: 11 (14) Spells: 9/10 levels left
+
+rFire   . . .        a - +0 dagger
+rCold   . . .        (no shield)
+rNeg    . . .        b - +0 robe
+rPois   .            c - +0 hat
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    +            (no boots)
+Will    .....        (no amulet)
+Stlth   ++           i - ring of wizardry
+HPRegen 0.22/turn    e - ring of see invisible
+MPRegen 0.22/turn
+
+%: wizardry (x1)
+@: no status effects
+A: magic regeneration
+a: no special abilities
+
+
+You were on level 1 of the Dungeon.
+You visited 1 branch of the dungeon, and saw 2 of its levels.
+
+You collected 33 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger (weapon)
+ h - a +0 whip
+Missiles
+ g - 33 stones
+Armour
+ b - a +0 robe (worn)
+ c - a +0 hat (worn)
+Jewellery
+ e - a ring of see invisible (right hand)
+ i - a ring of wizardry (left hand)
+Scrolls
+ f - a scroll of vulnerability
+Potions
+ d - a potion of magic
+
+
+   Skills:
+ + Level 2,5 Dodging
+ + Level 2,6 Stealth
+ + Level 4,9 Spellcasting
+ + Level 2,8 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,2 Necromancy
+ + Level 1,1 Translocations
+
+
+You had 9 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           52%        1d5       1%          1
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Blink                    Tloc           14%        N/A       6%          2
+ Call Imp                 Summ           14%        N/A       6%          2
+ Grave Claw               Necr           14%        2d8       6%          2
+ Mephitic Cloud           Conj/Alch/Air  6%         N/A       12%         3
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (2/15)            
+
+Altars:
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+The quokka is heavily wounded.
+The quokka bites you.
+The magic dart hits the quokka but does no damage.
+The quokka is heavily wounded.
+The quokka bites you. The quokka closely misses you.
+The quokka bites you.
+* * * LOW HITPOINT WARNING * * *
+You closely miss the quokka.
+The quokka is heavily wounded.
+The quokka closely misses you.
+Okay, then.
+You closely miss the quokka.
+The quokka is heavily wounded.
+The quokka misses you.
+You miss the quokka.
+The quokka is heavily wounded.
+The quokka barely misses you.
+Your magical contamination has completely faded away.
+You hit the quokka.
+The quokka is severely wounded.
+The quokka barely misses you. The quokka closely misses you.
+You are too injured to fight recklessly!
+You closely miss the quokka.
+The quokka is severely wounded.
+The quokka closely misses you.
+You hit the quokka.
+The quokka is almost dead.
+The quokka bites you.
+* * * LOW HITPOINT WARNING * * *
+The quokka bites you.
+* * * LOW HITPOINT WARNING * * *
+You are too injured to fight recklessly!
+There is an open door here.
+The quokka barely misses you.
+The quokka misses you.
+The quokka attacks as it pursues you! The quokka misses you.
+The quokka bites you.
+* * * LOW HITPOINT WARNING * * *
+The quokka attacks as it pursues you! The quokka bites you.
+You die...
+
+      #.#             #.>##     #.##.!.........##
+      #.#             #..########.##.........#..##
+      #.#             #.........#.##.........##..#
+      #.##          ###.#######.#.###.......####.#
+      #..#         ##.[.#     #....###.....##  #.#####
+      ##.#         #..###     ###..#########   #.....#
+       #.#         #.#########  #...##         #####.#
+     ###.#####     #.........#  #.#..#######     ###.######
+     #.......# #####.........####@##.......#    ##...##...##
+     #.>.....###..[..............r.........#   ##..........##
+     #....†......##..........#......#......#####............#
+######.......######.#........#...............)..............#
+#....#.......######.#........#......############............#
+####.#.......#..)...#############.###          ##..........##
+   #.........#....###       #####.#             ##...##...##
+   ##........#....#         #>..'.#              ##########
+    ##.......#....#         ##.####
+
+
+You could see a quokka.
+
+Vanquished Creatures
+  A dart slug (D:1)
+  2 endoplasms (D:1)
+  A hobgoblin (D:1)
+  A quokka (D:1)
+  2 ball pythons (D:1)
+  4 goblins (D:1)
+  A kobold (D:1)
+  5 rats (D:1)
+17 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Cabu the Deep Elf Hedge Wizard began the quest for the Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+   383 | D:1      | Reached XP level 2. HP: 15/15 MP: 7/9
+  1412 | D:1      | Slain by a quokka
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      amcnicky_arrival_choice, layout_rooms
+D:2:      layout_basic, basic_altar
+
+Action                     || total
+---------------------------++-------
+  Melee: Dagger            ||    13
+   Cast: Magic Dart        ||    37
+    Use: Potion            ||     3
+         Scroll            ||     2
+ Armour: Robe              ||    11
+  Dodge: Dodged            ||    26
+

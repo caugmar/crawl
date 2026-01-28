@@ -1,0 +1,182 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (console) character file.
+
+Game seed: 8547165528493971221
+
+Cabu the Magician (Deep Elf Hedge Wizard)           Turns: 1378, Time: 00:09:54
+
+Health: 15/15      AC:  2    Str:  6 (7)  XL:     2   Next: 55%
+Magic:  9/9        EV: 11    Int: 16 (18) God:    
+Gold:   33         SH:  0    Dex: 11 (14) Spells: 9/10 levels left
+
+rFire   . . .        a - +0 dagger
+rCold   . . .        (no shield)
+rNeg    . . .        b - +0 robe
+rPois   .            c - +0 hat
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    +            (no boots)
+Will    .....        (no amulet)
+Stlth   ++           i - ring of wizardry
+HPRegen 0.22/turn    e - ring of see invisible
+MPRegen 0.22/turn
+
+%: wizardry (x1)
+@: no status effects
+A: magic regeneration
+a: no special abilities
+
+
+You are on level 1 of the Dungeon.
+You have visited 1 branch of the dungeon, and seen 1 of its levels.
+
+You have collected 33 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger (weapon)
+ h - a +0 whip
+Missiles
+ g - 33 stones
+Armour
+ b - a +0 robe (worn)
+ c - a +0 hat (worn)
+Jewellery
+ e - a ring of see invisible (right hand)
+ i - a ring of wizardry (left hand)
+Scrolls
+ f - a scroll of vulnerability
+Potions
+ d - a potion of magic
+
+
+   Skills:
+ + Level 2,5 Dodging
+ + Level 2,6 Stealth
+ + Level 4,9 Spellcasting
+ + Level 2,8 Conjurations
+ + Level 1,1 Summonings
+ + Level 1,2 Necromancy
+ + Level 1,1 Translocations
+
+
+You have 9 spell levels left.
+You know the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           52%        1d5       1%          1
+
+Your spell library contains the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Blink                    Tloc           14%        N/A       6%          2
+ Call Imp                 Summ           14%        N/A       6%          2
+ Grave Claw               Necr           14%        2d8       6%          2
+ Mephitic Cloud           Conj/Alch/Air  6%         N/A       12%         3
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (1/15)            
+
+Altars:
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+Found a murky amethyst potion.
+Things that are here:
+a +0 dagger; a goblin skeleton
+Found 7 stones.
+You now have 33 gold pieces (gained 9).
+Things that are here:
+a +0 club; a goblin skeleton
+k - a scroll labelled RIXYVVI GUNYINIRORGH
+There are no items here.
+As you read the scroll labelled RIXYVVI GUNYINIRORGH, it crumbles to dust.
+It is a scroll of identify.
+You don't currently have any unidentified items.
+k - a murky amethyst potion
+There are no items here.
+It was a potion of heal wounds. You feel much better.
+You drop a potion of degeneration.
+g - 33 stones (gained 7)
+A goblin comes into view. It is wielding a +0 club.
+The magic dart hits the goblin.
+You kill the goblin!
+Magic restored.
+A hobgoblin comes into view.
+The magic dart hits the hobgoblin.
+The hobgoblin is moderately wounded.
+The hobgoblin shouts!
+The magic dart hits the hobgoblin.
+You kill the hobgoblin!
+You start resting.
+Magic restored.
+You start waiting.
+Done waiting.
+Key pressed, stopping explore.
+You see here a rat skeleton.
+You see here a rat skeleton.
+Done exploring.
+(D) Dungeon   
+Where to? (? - help) 
+Okay, then.
+Unknown command.
+Save game and return to main menu? 
+
+      #.#             #..########.##.........#..##
+      #.#             #.........#.##.........##..#
+      #.##          ###.#######.#.###.......####.#
+      #..#         ##.[.#     #....###.....##  #.#####
+      ##.#         #..###     ###..#########   #.....#
+       #.#         #.#########  #...##         #####.#
+     ###.#####     #.........#  #.#..#######     ###.######
+     #.......# #####.........####.##.......#    ##...##...##
+     #.>.....###..[.........@..............#   ##..........##
+     #....†......##..........#......#......#####............#
+######.......######.#........#...............)..............#
+#....#.......######.#........#......############............#
+####.#.......#..)...#############.###          ##..........##
+   #.........#....###       #####.#             ##...##...##
+   ##........#....#         #>..'.#              ##########
+    ##.......#....#         ##.####
+     #............#          #.#
+
+
+There are no monsters in sight!
+
+Vanquished Creatures
+  A dart slug (D:1)
+  2 endoplasms (D:1)
+  A hobgoblin (D:1)
+  A quokka (D:1)
+  2 ball pythons (D:1)
+  4 goblins (D:1)
+  A kobold (D:1)
+  5 rats (D:1)
+17 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Cabu the Deep Elf Hedge Wizard began the quest for the Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+   383 | D:1      | Reached XP level 2. HP: 15/15 MP: 7/9
+
+Illustrated notes
+
+Action                     || total
+---------------------------++-------
+  Melee: Dagger            ||     7
+   Cast: Magic Dart        ||    34
+    Use: Potion            ||     3
+         Scroll            ||     2
+ Armour: Robe              ||     3
+  Dodge: Dodged            ||    14
+

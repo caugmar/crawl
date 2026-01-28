@@ -1,0 +1,210 @@
+ Dungeon Crawl Stone Soup version 0.33.1 (console) character file.
+
+Game seed: 16253678629518730409
+
+Mutaach the Conjurer (Deep Elf Conjurer)            Turns: 2635, Time: 00:14:32
+
+Health: 23/24      AC:  3    Str:  4    XL:     4   Next: 60%
+Magic:  11/12      EV: 11    Int: 25    God:    
+Gold:   103        SH:  0    Dex: 13    Spells: 10/11 levels left
+
+rFire   + . .          - Nothing wielded
+rCold   . . .        (no offhand)
+rNeg    . . .        a - +0 robe
+rPois   .            o - +0 helmet
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    .            (no boots)
+Will    .....        (no amulet)
+Stlth   ++           l - ring of protection from fire
+HPRegen 0.24/turn    (no ring)
+MPRegen 0.26/turn
+
+%: no passive effects
+@: no status effects
+A: magic regeneration
+a: no special abilities
+
+
+You are on level 3 of the Dungeon.
+You have visited 1 branch of the dungeon, and seen 3 of its levels.
+
+You have collected 103 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ h - a +1 dagger of venom
+ r - a +0 club
+ s - a +0 mace
+ u - a +3 whip
+ v - a +0 dagger
+Armour
+ a - a +0 robe (worn)
+ o - a +0 helmet (worn)
+Jewellery
+ c - a ring of magical power
+ l - a ring of protection from fire (worn)
+Scrolls
+ d - 2 scrolls labelled LICRYU HAODOR
+ f - a scroll labelled DOVYOM FIMOCSU
+ g - 2 scrolls labelled WEALASHRITE
+ k - a scroll labelled POOFAI UMAXU
+ m - a scroll labelled TANWITRI NITEY
+ n - a scroll labelled WEDAOCH YRCHUL
+ p - a scroll labelled JIPRI TIGAC
+ q - a scroll labelled FYTUESCH NAUS
+Potions
+ b - a potion of magic
+ e - a green potion
+ i - a smoky green potion
+ w - a sedimented green potion
+Baubles
+ t - 3 flux baubles
+Talismans
+ j - an inkwell talisman
+ x - a scarab talisman
+
+
+   Skills:
+ + Level 2,6 Dodging
+ + Level 2,6 Stealth
+ + Level 4,1 Spellcasting
+ + Level 6,0 Conjurations
+
+
+You have 10 spell levels left.
+You know the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           100%       1d8       1%          1
+
+Your spell library contains the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Searing Ray              Conj           70%        2d7       1%          2
+ Hailstorm                Conj/Ice       20%        3d7       8%          3
+ Freeze                   Ice            20%        1d4       9%          1
+ Frozen Ramparts          Ice            10%        1d2       26%         3
+ Fulminant Prism          Conj/Alch      10%        3d9       26%         4
+ Iskenderun's Mystic Bla  Conj/Tloc      20%        2d6 (+2d3 26%         4
+ Arcjolt                  Conj/Air       10%        1d20      58%         5
+ Vhi's Electric Charge    Tloc/Air       10%        N/A       65%         4
+ Plasma Beam              Fire/Air       2%         2x1d12    100%        6
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (3/15)            
+
+Altars:
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+You kill the ball python!
+Things that are here:
+a +0 dagger; a +0 robe
+Items here: ))) [[ †††.
+You now have 103 gold pieces (gained 15).
+Things that are here:
+a +0 short sword; an orc corpse
+Things that are here:
+a +0 short sword; an orc corpse
+Found a scarab talisman.
+There is an escape hatch in the floor here.
+A ball python comes into view.
+The ball python hisses angrily.
+Casting: Magic Dart (safe; 1% risk of failure)
+Confirm with . or Enter, or press ? or * to list all spells.
+Aiming: Magic Dart (safe; 1% risk of failure)
+Press: ? - help, Shift-Dir - straight line
+Aim: a ball python (100% to hit)
+The magic dart hits the ball python.
+The ball python is moderately wounded.
+The ball python bites you but does no damage.
+The ball python misses you. The ball python barely misses you. The ball python
+grabs you.
+The ball python constricts you.
+Casting: Magic Dart (safe; 1% risk of failure)
+Confirm with . or Enter, or press ? or * to list all spells.
+Aiming: Magic Dart (safe; 1% risk of failure)
+Press: ? - help, Shift-Dir - straight line
+Aim: a ball python (moderately wounded, constricting you, 100% to hit)
+The magic dart hits the ball python.
+You kill the ball python!
+You see here a scarab talisman.
+x - a scarab talisman
+Save game and return to main menu? 
+Welcome back, Mutaach the Deep Elf Conjurer.
+Press ? for a list of commands and other information.
+Unknown command.
+Unknown command.
+Unknown command.
+Unknown command.
+Save game and return to main menu? 
+
+            #
+      #####.###
+ ######........
+ #....@.†....#
+ #.####.####.#
+      #.#
+      #.#
+      #.#
+      #.#
+.######>#
+........#
+........#
+
+
+There are no monsters in sight!
+
+Vanquished Creatures
+  2 orc wizards (D:3)
+  2 adders (D:2)
+  A dart slug (D:3)
+  3 endoplasms
+  3 giant cockroaches
+  4 hobgoblins
+  6 orcs (D:3)
+  A quokka (D:3)
+  4 ball pythons
+  3 bats
+  2 frilled lizards (D:2)
+  5 goblins
+  3 kobolds
+  5 rats
+44 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Mutaach the Deep Elf Conjurer began the quest for the Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 6/6
+   420 | D:1      | Reached XP level 2. HP: 15/15 MP: 6/8
+   781 | D:1      | Reached skill level 5 in Conjurations
+  1440 | D:2      | Reached XP level 3. HP: 19/19 MP: 5/9
+  2300 | D:3      | Reached XP level 4. HP: 24/24 MP: 5/11
+  2510 | D:3      | Reached skill level 6 in Conjurations
+
+Illustrated notes
+
+Skill      XL: |  1  2  3  4 |
+---------------+-------------+-----
+Conjurations   |     5     6 |  6,0
+Spellcasting   |           4 |  4,1
+Dodging        |             |  2,6
+Stealth        |             |  2,6
+
+Action                     |  1- 3 |  4- 6 || total
+---------------------------+-------+-------++-------
+   Cast: Magic Dart        |    62 |    24 ||    86
+ Armour: Robe              |     1 |     3 ||     4
+  Dodge: Dodged            |     6 |     3 ||     9
+

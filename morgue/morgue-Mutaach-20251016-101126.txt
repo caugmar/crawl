@@ -1,0 +1,241 @@
+ Dungeon Crawl Stone Soup version 0.33.1 (tiles) character file.
+
+Game seed: 15220778840216498101
+
+49 Mutaach the Tinkerer (level 3, 0/19 HPs)
+             Began as a Deep Elf Forgewright on Oct 10, 2025.
+             Was a Follower of Makhleb.
+             Succumbed to an adder's poison
+             ... while paralysed by Grinder
+             ... on level 3 of the Dungeon on Oct 16, 2025.
+             The game lasted 00:13:38 (1705 turns).
+
+Mutaach the Tinkerer (Deep Elf Forgewright)         Turns: 1705, Time: 00:13:38
+
+Health: 0/19       AC:  2    Str:  7    XL:     3   Next: 51%
+Magic:  10/10      EV:  2    Int: 21    God:    Makhleb [*.....]
+Gold:   150        SH:  0    Dex: 13    Spells: 9/10 levels left
+
+rFire   . . .        j - +3 hand axe
+rCold   . . .        (no offhand)
+rNeg    . . .        b - +0 robe
+rPois   .            (no helmet)
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    .            (no boots)
+Will    .....        (no amulet)
+Stlth   ++           (no ring)
+HPRegen 0.23/turn    (no ring)
+MPRegen 0.24/turn
+
+%: no passive effects
+@: paralysed, lethally poisoned (0 -> -3)
+A: magic regeneration
+a: Renounce Religion
+
+
+You were on level 3 of the Dungeon.
+You worshipped Makhleb.
+Makhleb was aware of your devotion.
+You visited 1 branch of the dungeon, and saw 3 of its levels.
+
+You collected 150 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 hammer
+ f - a +0 mace
+ g - a +0 dagger
+ j - a +3 hand axe (weapon)
+ l - a +0 trident
+ p - a +0 short sword
+ u - a +0 hand axe
+Armour
+ b - a +0 robe (worn)
+ v - a +0 ring mail
+Magical Staves
+ s - a staff of alchemy
+ t - a staff of fire
+Scrolls
+ e - a scroll of enchant armour {unknown}
+ k - a scroll of teleportation {unknown}
+ m - a scroll of noise {unknown}
+ o - a scroll of enchant weapon {unknown}
+ q - 2 scrolls of fear {unknown}
+Potions
+ c - a potion of magic
+ d - a potion of haste {unknown}
+ h - 2 potions of curing {unknown}
+ n - a potion of berserk rage {unknown}
+Talismans
+ i - a quill talisman
+ r - an inkwell talisman
+
+
+   Skills:
+ + Level 2,5 Dodging
+ + Level 2,5 Stealth
+ + Level 4,2 Spellcasting
+ + Level 5,1 Forgecraft
+
+
+You had 9 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Kinetic Grapnel       Frge           100%       1d8       1%          1
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Construct Spike Launche  Frge           52%        2d5       2%          2
+ Launch Clockwork Bee     Frge           26%        N/A       4%          3
+ Forge Blazeheart Golem   Fire/Frge      15%        N/A       38%         4
+ Forge Lightning Spire    Air/Frge       15%        3d4       38%         4
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (3/15)            
+
+Altars:
+Makhleb
+
+Annotations:
+D:3 Grinder
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+The orc barely misses you.
+The grapnel guides your strike. You hit the orc.
+You kill the orc!
+Makhleb accepts your kill.
+Grinder gestures at you.
+Pain shoots through your body!
+A giant cockroach comes into view.
+Things that are here:
+a +0 hand axe; a +0 ring mail; an orc corpse
+Okay, then.
+u - a +0 hand axe; v - a +0 ring mail
+Casting: Kinetic Grapnel (safe; 1% risk of failure)
+Confirm with . or Enter, or press ? or * to list all spells.
+Aiming: Kinetic Grapnel (safe; 1% risk of failure)
+Press: ? - help, Shift-Dir - straight line
+Aim: Grinder (75% to hit)
+The kinetic grapnel hits Grinder.
+Grinder is lightly wounded.
+The giant cockroach waves its antennae.
+Grinder says, "There's only one good use for a tongue: cutting it out."
+Grinder closely misses you.
+Grinder gestures at you.
+You resist with significant effort.
+The grapnel comes loose from Grinder.
+Grinder attacks as she pursues you! Grinder hits you.
+You writhe in agony.
+The adder attacks as it pursues you! The adder barely misses you.
+The adder attacks as it pursues you! The adder barely misses you.
+Grinder blinks!
+Grinder gestures at you.
+You suddenly lose the ability to move! The adder bites you.
+The adder bites you.
+* * * LOW HITPOINT WARNING * * *
+The adder bites you.
+* * * LOW HITPOINT WARNING * * *
+The adder bites you.
+* * * LOW HITPOINT WARNING * * *
+You are lethally poisoned!
+The adder poisons you!
+You die...
+
+          #..
+ #.#      ..#
+ ...      #.#
+ #.#      #.#
+ #.#      #.#
+ #B#      #.#
+ #.#      #.#
+ #.####   #.######.
+ #†...#####........
+ #.....BS@.....###~
+ #.##.###.#.#...<..
+ #.##..(5.........#
+ #........#.#.#####
+ #..#..##.....#
+ #..#..##.#.#####
+ #.....##........
+ ...#...>...#####
+....#####.#.#
+ ..     ..#.#
+
+
+You could see Grinder, an adder and a giant cockroach.
+
+Vanquished Creatures
+  A gnoll (D:1)
+  A ribbon worm (D:2)
+  An orc (D:3)
+  6 endoplasms
+  A giant cockroach (D:2)
+  2 hobgoblins (D:2)
+  3 jackals (D:2)
+  3 quokkas
+  5 ball pythons
+  2 bats (D:2)
+  A frilled lizard (D:1)
+  6 goblins
+  3 kobolds
+  4 rats (D:1)
+39 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Mutaach the Deep Elf Forgewright began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 6/6
+   435 | D:1      | Reached XP level 2. HP: 15/15 MP: 5/8
+   899 | D:2      | Reached skill level 5 in Forgecraft
+   899 | D:2      | Reached XP level 3. HP: 19/19 MP: 7/10
+  1247 | D:2      | Found a faded altar of an unknown god.
+  1330 | D:2      | Prayed at the altar of an unknown god.
+  1330 | D:2      | Became a worshipper of Makhleb the Destroyer
+  1330 | D:2      | Reached * piety under Makhleb
+  1683 | D:3      | Noticed Grinder
+  1701 | D:3      | Paralysed by Grinder for 5 turns
+  1705 | D:3      | Succumbed to an adder's poison
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      dpeg_arrival_round_a, layout_loops_ring, grunt_decor_mini_mirrors,
+          grunt_decor_fettered
+D:2:      layout_basic, shapermc_ecumenical_altar_gd, corexii_leaking_fountain,
+          nicolae_underground_beach
+D:3:      minmay_angry_zag, layout_loops_ring, chequers_serial_rivers_marsh,
+          uniq_grinder, uniq_crazy_yiuf_cottage
+
+Skill      XL: |  1  2  3 |
+---------------+----------+-----
+Forgecraft     |     5    |  5,1
+Spellcasting   |        4 |  4,2
+Dodging        |          |  2,5
+Stealth        |          |  2,5
+
+Action                     || total
+---------------------------++-------
+  Melee: Mace              ||     5
+         Hand axe          ||    70
+         Trident           ||     4
+   Cast: Kinetic Grapnel   ||    61
+ Armour: Robe              ||    12
+  Dodge: Dodged            ||    13
+   Form:                   ||     1
+         Scroll            ||     1
+

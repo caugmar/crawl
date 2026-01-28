@@ -1,0 +1,261 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (tiles) character file.
+
+Game seed: 586996571057039462
+
+84 Nyp Kay the Magician (level 4, 0/24 HPs)
+             Began as a Deep Elf Hedge Wizard on Dec 19, 2024.
+             Slain by Pargi (3 damage)
+             ... on level 3 of the Dungeon on Dec 26, 2024.
+             The game lasted 00:11:16 (1871 turns).
+
+Nyp Kay the Magician (Deep Elf Hedge Wizard)        Turns: 1871, Time: 00:11:17
+
+Health: 0/24       AC:  3    Str:  7    XL:     4   Next: 24%
+Magic:  10/13      EV: 11    Int: 21    God:    
+Gold:   151        SH:  0    Dex: 14    Spells: 8/14 levels left
+
+rFire   . . .        e - +1 hand axe (flame)
+rCold   . . .        (no shield)
+rNeg    . . .        g - +0 leather armour
+rPois   .            c - +0 hat
+rElec   .            (no cloak)
+rCorr   .            (no gloves)
+SInv    .            (no boots)
+Will    .....        (no amulet)
+Stlth   ++           (no ring)
+HPRegen 0.24/turn    (no ring)
+MPRegen 0.26/turn
+
+%: no passive effects
+@: mighty
+A: magic regeneration
+a: no special abilities
+
+
+You were on level 3 of the Dungeon.
+You visited 1 branch of the dungeon, and saw 4 of its levels.
+
+You collected 151 gold pieces.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger
+ e - a +1 hand axe of flaming (weapon)
+ i - a +2 dagger of draining
+Missiles
+ h - 2 throwing nets
+Armour
+ b - a +0 robe
+ c - a +0 hat (worn)
+ g - a +0 leather armour (worn)
+Scrolls
+ f - 3 scrolls of identify {unknown}
+ l - a scroll of fear {unknown}
+Potions
+ d - a potion of magic
+ m - a potion of might
+ n - a potion of enlightenment {unknown}
+ o - a potion of brilliance {unknown}
+ p - a potion of resistance {unknown}
+ q - a potion of attraction {unknown}
+
+
+   Skills:
+ + Level 0,1 Fighting
+ + Level 0,2 Axes
+ + Level 0,5 Armour
+ + Level 3,0 Dodging
+ + Level 2,9 Stealth
+ + Level 5,6 Spellcasting
+ + Level 3,0 Conjurations
+ + Level 1,2 Summonings
+ + Level 1,2 Necromancy
+ + Level 1,1 Translocations
+
+
+You had 8 spell levels left.
+You knew the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           72%        1d6       4%          1
+b - Blink                 Tloc           20%        N/A       14%         2
+c - Summon Small Mammal   Summ           44%        N/A       9%          1
+d - Call Imp              Summ           22%        N/A       14%         2
+
+Your spell library contained the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Grave Claw               Necr           22%        2d8       14%         2
+ Hailstorm                Conj/Ice       12%        3d6       24%         3
+ Call Canine Familiar     Summ           11%        N/A       26%         3
+ Mephitic Cloud           Conj/Alch/Air  10%        N/A       28%         3
+ Summon Ice Beast         Ice/Summ       8%         N/A       34%         3
+ Summon Blazeheart Golem  Fire/Summ      8%         N/A       75%         4
+ Permafrost Eruption      Ice/Erth       2%         2x4d2     100%        6
+ Sculpt Simulacrum        Ice/Alch       2%         N/A       100%        6
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (4/15)            
+Temple: D:4-7       
+
+Altars:
+Dithmenos
+Wu Jian
+
+Annotations:
+D:2 Natasha
+D:3 Pargi
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+You flicker for a moment.
+Magic restored.
+You climb downwards.
+You hear the sound of rushing water.
+There is an entrance to a sewer on this level. Hurry and find it before the
+portal rusts away!
+There is a stone staircase leading up here.
+Press: ? - help, v - describe, . - travel
+Here: a gnoll, wielding a +0 club (asleep, unable to see you)
+The floor.
+The magic dart hits the ufetubus.
+The ufetubus is lightly wounded.
+The ufetubus shouts! x2; You hear a shout! The gnoll shouts!
+The magic dart hits the ufetubus.
+The ufetubus is heavily wounded.
+A gnoll comes into view. It is wielding a +0 spear.
+The magic dart hits the gnoll but does no damage.
+The magic dart hits the gnoll.
+The gnoll is heavily wounded.
+The magic dart hits the gnoll but does no damage.
+The gnoll is moderately wounded.
+You flicker back into view.
+A gnoll comes into view. It is wielding a +0 club.
+The gnoll hits you from afar with a +0 spear.
+You are too injured to fight recklessly!
+You are too injured to fight recklessly!
+The gnoll misses you.
+You climb upwards.
+Level annotation: Pargi
+Pargi bites you. Pargi claws you. x2
+* * * LOW HITPOINT WARNING * * *
+Pargi bites you.
+* * * LOW HITPOINT WARNING * * *
+Pargi claws you.
+* * * LOW HITPOINT WARNING * * *
+Pargi claws you but does no damage.
+There is a stone staircase leading down here.
+It was a potion of might.
+You feel very mighty all of a sudden.
+Pargi closely misses you. Pargi claws you but does no damage. Pargi claws you.
+You die...
+
+    ############
+#####...[.T....#
+...........@...#
+...............#
+...............#
+.....###########
+#.#..#
+#.####
+#.#
+#.#
+._.
+...#
+
+
+You could see Pargi.
+
+Vanquished Creatures
+  An adder (D:2)
+  4 gnolls (D:2)
+  3 ball pythons
+  A bat (D:2)
+  6 endoplasms
+  A giant cockroach (D:1)
+  5 hobgoblins (D:1)
+  5 kobolds
+  A frilled lizard (D:2)
+  3 goblins
+  4 rats
+34 creatures vanquished.
+
+Vanquished Creatures (collateral kills)
+  A frilled lizard (D:2)
+1 creature vanquished.
+
+Grand Total: 35 creatures vanquished
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Nyp Kay the Deep Elf Hedge Wizard began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+     3 | D:1      | Noticed an electric eel
+     4 | D:1      | Noticed an electric eel
+   245 | D:1      | Reached skill level 5 in Spellcasting
+   245 | D:1      | Reached XP level 2. HP: 10/14 MP: 10/10
+   985 | D:2      | Reached XP level 3. HP: 19/19 MP: 4/11
+  1084 | D:2      | Noticed Natasha
+  1084 | D:2      | Found a shadowy altar of Dithmenos.
+  1308 | D:2      | Learned a level 2 spell: Blink
+  1310 | D:2      | Learned a level 1 spell: Summon Small Mammal
+  1330 | D:2      | Learned a level 2 spell: Call Imp
+  1334 | D:2      | Reached XP level 4. HP: 24/24 MP: 8/13
+  1828 | D:3      | Noticed Pargi
+  1838 | D:3      | Found an ornate altar of the Wu Jian Council.
+  1871 | D:3      | Slain by Pargi
+
+Illustrated notes
+
+Levels and vault maps discovered:
+D:1:      arrival_aquarium_b, layout_rooms, serial_forest,
+          infiniplex_forest_lined_3_way, infiniplex_forest_clump_large,
+          infiniplex_forest_end_2, infiniplex_forest_end_3,
+          infiniplex_forest_lined_4_way, infiniplex_forest_lined_2,
+          infiniplex_forest_clump_C
+D:2:      layout_loops_ring, serial_bayou, serial_bayou_pond_e,
+          serial_bayou_pond_d, serial_bayou_pond_d, serial_bayou_pond_e,
+          basic_altar, uniq_natasha
+D:3:      layout_rooms, pdpol_wu_jian_five_deadly_venoms, serial_shops, shop,
+          uniq_ijyb, uniq_pargi, uniq_terence
+D:4:      layout_rooms, grunt_qazlal_clouds, minmay_temple_entry_wispy,
+          portal_sewer_entry_c, minmay_a_box_with_orc_wizards_in_it, uniq_robin,
+          uniq_eustachio
+
+Skill      XL: |  1  2  3 |
+---------------+----------+-----
+Spellcasting   |  5       |  5,6
+Conjurations   |        3 |  3,0
+Dodging        |        3 |  3,0
+Fighting       |          |  0,1
+Axes           |          |  0,2
+Armour         |          |  0,5
+Stealth        |          |  2,9
+Summonings     |          |  1,2
+Necromancy     |          |  1,2
+Translocations |          |  1,1
+
+Action                     |  1- 3 |  4- 6 || total
+---------------------------+-------+-------++-------
+  Melee: Hand axe          |    13 |     3 ||    16
+         Dagger            |     2 |       ||     2
+   Cast: Magic Dart        |    76 |    14 ||    90
+         Call Imp          |       |     3 ||     3
+         Summon Small Mamm |       |     1 ||     1
+         Blink             |       |     1 ||     1
+    Use: Potion            |     2 |     3 ||     5
+         Scroll            |     2 |       ||     2
+ Armour: Leather armour    |    15 |    24 ||    39
+  Dodge: Dodged            |    23 |    11 ||    34
+

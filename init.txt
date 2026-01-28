@@ -1,0 +1,18 @@
+explore_delay = 50
+view_max_width = 80
+tile_font_crt_size = 22
+tile_font_stat_size = 22
+tile_font_msg_size = 20
+tile_font_tip_size = 20
+tile_font_lbl_size = 18
+tile_font_ft_light = false
+messages_at_top = false
+
+friend_highlight = bold
+neutral_highlight = underline
+unusual_highlight = underline
+stab_highlight = underline
+may_stab_highlight = underline
+heap_highlight = underline
+feature_item_highlight = underline
+trap_item_highlight = underline

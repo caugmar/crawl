@@ -1,0 +1,228 @@
+ Dungeon Crawl Stone Soup version 0.32.1 (tiles) character file.
+
+Game seed: 8491731986065957214
+
+Puj Aseu the Magician (Deep Elf Hedge Wizard)       Turns: 2045, Time: 00:16:41
+
+Health: 19/19      AC:  8    Str: 13    XL:     3   Next: 48%
+Magic:  12/12      EV: 10    Int: 20    God:    
+Gold:   28         SH:  0    Dex: 14    Spells: 10/13 levels left
+
+rFire   . . .        a - +0 dagger
+rCold   + . .        (no shield)
+rNeg    . . .        l - +0 ring mail
+rPois   .            c - +0 hat
+rElec   +            (no cloak)
+rCorr   +            k - +0 pair of gloves
+SInv    .            j - +1 pair of boots of Qyheegosh {rElec rCorr}
+Will    .....        (no amulet)
+Stlth   ++           f - ring of protection from cold
+HPRegen 0.23/turn    i - +6 ring of strength
+MPRegen 0.26/turn
+
+%: no passive effects
+@: no status effects
+A: magic regeneration
+a: no special abilities
+
+
+You are on level 3 of the Dungeon.
+You have visited 1 branch of the dungeon, and seen 3 of its levels.
+
+You have collected 100 gold pieces.
+You have spent 72 gold pieces at shops.
+
+Inventory:
+
+Hand Weapons
+ a - a +0 dagger (weapon)
+Missiles
+ g - 23 stones
+Armour
+ b - a +0 robe
+ c - a +0 hat (worn)
+ j - the +1 pair of boots of Qyheegosh (worn) {rElec rCorr}
+   (You acquired it on level 2 of the Dungeon)   
+   
+   rElec:      It insulates you from electricity.
+   rCorr:      It protects you from acid and corrosion.
+ k - a +0 pair of gloves (worn)
+ l - a +0 ring mail (worn)
+Jewellery
+ f - a ring of protection from cold (left hand)
+ i - a +6 ring of strength (right hand)
+Talismans
+ m - a maw talisman
+Scrolls
+ h - a scroll of fear
+ o - a scroll of identify
+Potions
+ d - a potion of magic
+ e - 3 potions of curing
+ n - a potion of might
+
+
+   Skills:
+ + Level 0,1 Armour
+ + Level 2,6 Dodging
+ + Level 3,0 Stealth
+ + Level 5,6 Spellcasting
+ + Level 2,6 Conjurations
+ + Level 1,1 Summonings
+ - Level 1,2 Necromancy
+ + Level 1,1 Translocations
+
+
+You have 10 spell levels left.
+You know the following spells:
+
+ Your Spells              Type           Power      Damage    Failure   Level
+a - Magic Dart            Conj           64%        1d6       8%          1
+b - Blink                 Tloc           20%        N/A       22%         2
+
+Your spell library contains the following spells:
+
+ Spells                   Type           Power      Damage    Failure   Level
+ Searing Ray              Conj           32%        2d5       12%         2
+ Call Imp                 Summ           20%        N/A       22%         2
+ Grave Claw               Necr           20%        2d8       22%         2
+ Mephitic Cloud           Conj/Alch/Air  9%         N/A       45%         3
+ Inner Flame              Hex/Fire       5%         N/A       58%         3
+ Flame Wave               Conj/Fire      11%        2d6       80%         4
+ Fulminant Prism          Conj/Alch      5%         3d7       80%         4
+ Sticky Flame             Fire/Alch      5%         2d4       94%         4
+ Bombard                  Conj/Erth      5%         9d2       100%        6
+ Death's Door             Necr           5%         N/A       100%        9
+
+
+Dungeon Overview and Level Annotations
+
+Branches:
+Dungeon (3/15)            
+
+Altars:
+
+Shops:
+D:2 ?
+
+
+Innate Abilities, Weirdness & Mutations
+
+You regenerate magic rapidly.
+
+Message History
+
+You see here a maw talisman.
+m - a maw talisman
+Setting a skill training target for Shapeshifting at 10.0.
+You see here a +0 whip.
+A hobgoblin comes into view.
+Found a book of Conjurations.
+The magic dart hits the hobgoblin.
+The hobgoblin is heavily wounded.
+The magic dart hits the hobgoblin.
+The hobgoblin is almost dead.
+The magic dart hits the hobgoblin.
+You kill the hobgoblin!
+You pick up a book of Conjurations and begin reading...
+You add the spells Searing Ray and Fulminant Prism to your library.
+You enter the shallow water.
+Moving in this stuff is going to be slow.
+You see here a +0 whip.
+You enter the shallow water.
+Moving in this stuff is going to be slow.
+You enter the shallow water.
+Moving in this stuff is going to be slow.
+You enter the shallow water.
+Moving in this stuff is going to be slow.
+You enter the shallow water.
+Moving in this stuff is going to be slow.
+Done exploring.
+Done exploring.
+Move the cursor to view the level map, or type ? for a list of commands.
+Returning to the game...
+Key pressed, stopping travel.
+There is a stone staircase leading down here.
+You climb downwards.
+There is a stone staircase leading up here.
+Found a stone staircase leading down.
+Found a stone staircase leading down.
+There is a stone staircase leading down here.
+o - a scroll of identify
+Casting: Magic Dart (safe; 8% risk of failure)
+Confirm with . or Enter, or press ? or * to list all spells.
+You don't know that spell.
+
+      #########
+..    #..@....#
+....###.#####.#
+.......>...#
+.######..#.#
+      #..#.#
+      #..#..
+   ####..####
+   #.....#
+   #.##.#####
+   #........#
+
+
+There are no monsters in sight!
+
+Vanquished Creatures
+  An adder (D:2)
+  3 dart slugs
+  3 endoplasms
+  3 giant cockroaches (D:2)
+  A goblin (D:2)
+  5 hobgoblins
+  2 jackals (D:1)
+  2 kobolds (D:2)
+  A quokka (D:1)
+  A ball python (D:2)
+  3 bats
+  2 frilled lizards (D:1)
+  2 rats
+29 creatures vanquished.
+
+Notes
+Turn   | Place    | Note
+-------+----------+-------------------------------------------
+     0 | D:1      | Learned a level 1 spell: Magic Dart
+     0 | D:1      | Learned a level 1 spell: Magic Dart
+     0 | D:1      | Puj Aseu the Deep Elf Hedge Wizard began the quest for the
+                  | Orb.
+     0 | D:1      | Reached XP level 1. HP: 10/10 MP: 7/7
+   348 | D:1      | Reached XP level 2. HP: 15/15 MP: 6/9
+   374 | D:1      | Got the Elucidation of the Grey Mortuary
+   430 | D:1      | Reached skill level 5 in Spellcasting
+   442 | D:1      | Learned a level 2 spell: Blink
+   870 | D:2      | Found Xipsid's Magic Scroll Boutique.
+   875 | D:2      | Bought a scroll of identify for 24 gold pieces
+   875 | D:2      | Bought a scroll of identify for 24 gold pieces
+  1078 | D:2      | Bought a scroll of identify for 24 gold pieces
+  1353 | D:2      | Reached XP level 3. HP: 19/19 MP: 9/12
+  1477 | D:2      | Identified a scroll of acquirement
+  1478 | D:2      | Acquired the +1 pair of boots of Qyheegosh {rElec rCorr}
+
+Illustrated notes
+
+Skill      XL: |  1  2  3 |
+---------------+----------+-----
+Spellcasting   |     5    |  5,6
+Stealth        |        3 |  3,0
+Armour         |          |  0,1
+Dodging        |          |  2,6
+Conjurations   |          |  2,6
+Summonings     |          |  1,1
+Necromancy     |          |  1,2
+Translocations |          |  1,1
+
+Action                     || total
+---------------------------++-------
+  Melee: Dagger            ||    31
+   Cast: Magic Dart        ||    58
+    Use: Scroll            ||     6
+ Armour: Robe              ||     5
+         Ring mail         ||    21
+  Dodge: Dodged            ||    20
+
